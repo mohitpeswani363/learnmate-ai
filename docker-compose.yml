@@ -1,0 +1,22 @@
+# docker compose up --build   then open http://localhost:8501
+# Secrets come from .env (never committed). Without a key the app runs on built-in answers.
+services:
+  learnmate:
+    build:
+      context: .
+      args:
+        PYTHON_IMAGE: ${PYTHON_IMAGE:-python:3.12-slim}
+    image: learnmate-ai:local
+    ports:
+      - "8501:8501"
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      LEARNMATE_DB_PATH: /app/var/learnmate.sqlite3
+    volumes:
+      - learnmate-data:/app/var
+    restart: unless-stopped
+
+volumes:
+  learnmate-data:

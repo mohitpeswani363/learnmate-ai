@@ -1,0 +1,762 @@
+{
+  "_meta": {
+    "version": "2026.11.1",
+    "data_status": "demo",
+    "banner": "DEMO DATA. Every contest in this file is an illustrative sample written for the Adobe mini-PS. Names, dates and rating ranges are not real announcements, are not verified and must never be shown as open or live.",
+    "source_policy": "No scraping and no live network calls. Real contest data may only come later from an authorised provider with permission, through learnmate.contests.providers.",
+    "fields": [
+      "contest_id",
+      "name",
+      "platform",
+      "contest_url",
+      "start",
+      "end",
+      "timezone",
+      "difficulty",
+      "rating_range",
+      "topics",
+      "eligibility",
+      "registration_url",
+      "source",
+      "last_verified",
+      "data_status"
+    ],
+    "difficulty_levels": [
+      "complete_beginner",
+      "beginner",
+      "intermediate",
+      "advanced"
+    ]
+  },
+  "contests": [
+    {
+      "contest_id": "DEMO-CC-STARTERS-A",
+      "name": "CodeChef Starters-style beginner round (DEMO)",
+      "platform": "CodeChef",
+      "series": "codechef_starters",
+      "contest_url": "https://www.codechef.com/contests",
+      "start": "2026-11-11T20:00:00+05:30",
+      "end": "2026-11-11T22:00:00+05:30",
+      "timezone": "Asia/Kolkata",
+      "difficulty": "beginner",
+      "rating_range": {
+        "min": 0,
+        "max": 1400,
+        "scale": "codechef",
+        "status": "demo_estimate",
+        "note": "Illustrative range for a contest of this style, not an official figure."
+      },
+      "topics": [
+        "implementation",
+        "math_basics",
+        "arrays_and_strings_basics",
+        "sorting",
+        "greedy"
+      ],
+      "eligibility": "Open to all registered users of the platform (demo text; check the real contest page).",
+      "registration_url": "https://www.codechef.com/contests",
+      "source": {
+        "name": "CodeChef contests page",
+        "url": "https://www.codechef.com/contests"
+      },
+      "last_verified": null,
+      "data_status": "demo",
+      "format": "individual",
+      "team_size": 1,
+      "languages": [
+        "any"
+      ],
+      "career_tags": [
+        "software_engineering"
+      ],
+      "rated": true,
+      "notes": ""
+    },
+    {
+      "contest_id": "DEMO-CF-DIV4-A",
+      "name": "Codeforces Div. 4-style round (DEMO)",
+      "platform": "Codeforces",
+      "series": "codeforces_div4",
+      "contest_url": "https://codeforces.com/contests",
+      "start": "2026-11-13T20:05:00+05:30",
+      "end": "2026-11-13T22:35:00+05:30",
+      "timezone": "Asia/Kolkata",
+      "difficulty": "complete_beginner",
+      "rating_range": {
+        "min": 0,
+        "max": 1400,
+        "scale": "codeforces",
+        "status": "demo_estimate",
+        "note": "Illustrative range for a contest of this style, not an official figure."
+      },
+      "topics": [
+        "implementation",
+        "math_basics",
+        "arrays_and_strings_basics",
+        "sorting"
+      ],
+      "eligibility": "Open to all registered users of the platform (demo text; check the real contest page).",
+      "registration_url": "https://codeforces.com/contests",
+      "source": {
+        "name": "Codeforces contests page",
+        "url": "https://codeforces.com/contests"
+      },
+      "last_verified": null,
+      "data_status": "demo",
+      "format": "individual",
+      "team_size": 1,
+      "languages": [
+        "any"
+      ],
+      "career_tags": [
+        "software_engineering"
+      ],
+      "rated": true,
+      "notes": ""
+    },
+    {
+      "contest_id": "DEMO-AC-ABC-A",
+      "name": "AtCoder Beginner Contest-style round (DEMO)",
+      "platform": "AtCoder",
+      "series": "atcoder_abc",
+      "contest_url": "https://atcoder.jp/contests/",
+      "start": "2026-11-14T21:00:00+09:00",
+      "end": "2026-11-14T22:40:00+09:00",
+      "timezone": "Asia/Tokyo",
+      "difficulty": "beginner",
+      "rating_range": {
+        "min": 0,
+        "max": 1999,
+        "scale": "atcoder",
+        "status": "demo_estimate",
+        "note": "Illustrative range for a contest of this style, not an official figure."
+      },
+      "topics": [
+        "implementation",
+        "math_basics",
+        "sorting",
+        "greedy",
+        "prefix_sums",
+        "graph_traversal",
+        "dynamic_programming"
+      ],
+      "eligibility": "Open to all registered users of the platform (demo text; check the real contest page).",
+      "registration_url": "https://atcoder.jp/contests/",
+      "source": {
+        "name": "AtCoder contests page",
+        "url": "https://atcoder.jp/contests/"
+      },
+      "last_verified": null,
+      "data_status": "demo",
+      "format": "individual",
+      "team_size": 1,
+      "languages": [
+        "C++",
+        "Python",
+        "Java",
+        "Rust",
+        "Go",
+        "Kotlin"
+      ],
+      "career_tags": [
+        "software_engineering"
+      ],
+      "rated": true,
+      "notes": ""
+    },
+    {
+      "contest_id": "DEMO-LC-WEEKLY-A",
+      "name": "LeetCode Weekly Contest-style round (DEMO)",
+      "platform": "LeetCode",
+      "series": "leetcode_weekly",
+      "contest_url": "https://leetcode.com/contest/",
+      "start": "2026-11-15T08:00:00+05:30",
+      "end": "2026-11-15T09:30:00+05:30",
+      "timezone": "Asia/Kolkata",
+      "difficulty": "beginner",
+      "rating_range": {
+        "min": 1200,
+        "max": 1900,
+        "scale": "leetcode",
+        "status": "demo_estimate",
+        "note": "Illustrative range for a contest of this style, not an official figure."
+      },
+      "topics": [
+        "arrays_and_strings_basics",
+        "hashing",
+        "two_pointers",
+        "binary_search",
+        "interview_patterns",
+        "dynamic_programming"
+      ],
+      "eligibility": "Open to all registered users of the platform (demo text; check the real contest page).",
+      "registration_url": "https://leetcode.com/contest/",
+      "source": {
+        "name": "LeetCode contest page",
+        "url": "https://leetcode.com/contest/"
+      },
+      "last_verified": null,
+      "data_status": "demo",
+      "format": "individual",
+      "team_size": 1,
+      "languages": [
+        "C++",
+        "Java",
+        "Python",
+        "JavaScript",
+        "Go",
+        "Kotlin",
+        "C#"
+      ],
+      "career_tags": [
+        "software_engineering",
+        "web_development",
+        "app_development",
+        "ai_ml",
+        "data_science"
+      ],
+      "rated": true,
+      "notes": ""
+    },
+    {
+      "contest_id": "DEMO-CF-DIV3-A",
+      "name": "Codeforces Div. 3-style round (DEMO)",
+      "platform": "Codeforces",
+      "series": "codeforces_div3",
+      "contest_url": "https://codeforces.com/contests",
+      "start": "2026-11-18T20:05:00+05:30",
+      "end": "2026-11-18T22:20:00+05:30",
+      "timezone": "Asia/Kolkata",
+      "difficulty": "beginner",
+      "rating_range": {
+        "min": 0,
+        "max": 1600,
+        "scale": "codeforces",
+        "status": "demo_estimate",
+        "note": "Illustrative range for a contest of this style, not an official figure."
+      },
+      "topics": [
+        "implementation",
+        "sorting",
+        "greedy",
+        "binary_search",
+        "prefix_sums",
+        "two_pointers",
+        "math_basics"
+      ],
+      "eligibility": "Open to all registered users of the platform (demo text; check the real contest page).",
+      "registration_url": "https://codeforces.com/contests",
+      "source": {
+        "name": "Codeforces contests page",
+        "url": "https://codeforces.com/contests"
+      },
+      "last_verified": null,
+      "data_status": "demo",
+      "format": "individual",
+      "team_size": 1,
+      "languages": [
+        "any"
+      ],
+      "career_tags": [
+        "software_engineering"
+      ],
+      "rated": true,
+      "notes": ""
+    },
+    {
+      "contest_id": "DEMO-CC-STARTERS-B",
+      "name": "CodeChef Starters-style intermediate division (DEMO)",
+      "platform": "CodeChef",
+      "series": "codechef_starters",
+      "contest_url": "https://www.codechef.com/contests",
+      "start": "2026-11-25T20:00:00+05:30",
+      "end": "2026-11-25T22:00:00+05:30",
+      "timezone": "Asia/Kolkata",
+      "difficulty": "intermediate",
+      "rating_range": {
+        "min": 1400,
+        "max": 2000,
+        "scale": "codechef",
+        "status": "demo_estimate",
+        "note": "Illustrative range for a contest of this style, not an official figure."
+      },
+      "topics": [
+        "greedy",
+        "binary_search",
+        "number_theory",
+        "graph_traversal",
+        "dynamic_programming",
+        "bit_manipulation"
+      ],
+      "eligibility": "Open to all registered users of the platform (demo text; check the real contest page).",
+      "registration_url": "https://www.codechef.com/contests",
+      "source": {
+        "name": "CodeChef contests page",
+        "url": "https://www.codechef.com/contests"
+      },
+      "last_verified": null,
+      "data_status": "demo",
+      "format": "individual",
+      "team_size": 1,
+      "languages": [
+        "any"
+      ],
+      "career_tags": [
+        "software_engineering"
+      ],
+      "rated": true,
+      "notes": ""
+    },
+    {
+      "contest_id": "DEMO-CF-DIV2-A",
+      "name": "Codeforces Div. 2-style round (DEMO)",
+      "platform": "Codeforces",
+      "series": "codeforces_div2",
+      "contest_url": "https://codeforces.com/contests",
+      "start": "2026-11-27T20:05:00+05:30",
+      "end": "2026-11-27T22:05:00+05:30",
+      "timezone": "Asia/Kolkata",
+      "difficulty": "intermediate",
+      "rating_range": {
+        "min": 1200,
+        "max": 2100,
+        "scale": "codeforces",
+        "status": "demo_estimate",
+        "note": "Illustrative range for a contest of this style, not an official figure."
+      },
+      "topics": [
+        "greedy",
+        "math_basics",
+        "binary_search",
+        "dynamic_programming",
+        "graph_traversal",
+        "number_theory",
+        "combinatorics"
+      ],
+      "eligibility": "Open to all registered users of the platform (demo text; check the real contest page).",
+      "registration_url": "https://codeforces.com/contests",
+      "source": {
+        "name": "Codeforces contests page",
+        "url": "https://codeforces.com/contests"
+      },
+      "last_verified": null,
+      "data_status": "demo",
+      "format": "individual",
+      "team_size": 1,
+      "languages": [
+        "any"
+      ],
+      "career_tags": [
+        "software_engineering"
+      ],
+      "rated": true,
+      "notes": ""
+    },
+    {
+      "contest_id": "DEMO-LC-BIWEEKLY-A",
+      "name": "LeetCode Biweekly Contest-style round (DEMO)",
+      "platform": "LeetCode",
+      "series": "leetcode_biweekly",
+      "contest_url": "https://leetcode.com/contest/",
+      "start": "2026-11-28T20:00:00+05:30",
+      "end": "2026-11-28T21:30:00+05:30",
+      "timezone": "Asia/Kolkata",
+      "difficulty": "intermediate",
+      "rating_range": {
+        "min": 1500,
+        "max": 2200,
+        "scale": "leetcode",
+        "status": "demo_estimate",
+        "note": "Illustrative range for a contest of this style, not an official figure."
+      },
+      "topics": [
+        "hashing",
+        "binary_search",
+        "heaps",
+        "graph_traversal",
+        "dynamic_programming",
+        "interview_patterns"
+      ],
+      "eligibility": "Open to all registered users of the platform (demo text; check the real contest page).",
+      "registration_url": "https://leetcode.com/contest/",
+      "source": {
+        "name": "LeetCode contest page",
+        "url": "https://leetcode.com/contest/"
+      },
+      "last_verified": null,
+      "data_status": "demo",
+      "format": "individual",
+      "team_size": 1,
+      "languages": [
+        "C++",
+        "Java",
+        "Python",
+        "JavaScript",
+        "Go",
+        "Kotlin",
+        "C#"
+      ],
+      "career_tags": [
+        "software_engineering",
+        "web_development",
+        "app_development",
+        "ai_ml",
+        "data_science"
+      ],
+      "rated": true,
+      "notes": ""
+    },
+    {
+      "contest_id": "DEMO-CLUB-INTRO",
+      "name": "Campus coding club intro contest (DEMO)",
+      "platform": "Campus club",
+      "series": "campus_club",
+      "contest_url": "https://example.org/demo-campus-contest",
+      "start": "2026-11-21T16:00:00+05:30",
+      "end": "2026-11-21T18:00:00+05:30",
+      "timezone": "Asia/Kolkata",
+      "difficulty": "complete_beginner",
+      "rating_range": null,
+      "topics": [
+        "implementation",
+        "math_basics",
+        "arrays_and_strings_basics"
+      ],
+      "eligibility": "Students of the host institute (demo text).",
+      "registration_url": null,
+      "source": {
+        "name": "Placeholder: no real source",
+        "url": "https://example.org/"
+      },
+      "last_verified": null,
+      "data_status": "demo",
+      "format": "individual",
+      "team_size": 1,
+      "languages": [
+        "any"
+      ],
+      "career_tags": [
+        "software_engineering"
+      ],
+      "rated": false,
+      "notes": "Fictional sample showing an unrated club contest. Not an IIT Patna announcement."
+    },
+    {
+      "contest_id": "DEMO-AC-ARC-A",
+      "name": "AtCoder Regular Contest-style round (DEMO)",
+      "platform": "AtCoder",
+      "series": "atcoder_arc",
+      "contest_url": "https://atcoder.jp/contests/",
+      "start": "2026-12-06T21:00:00+09:00",
+      "end": "2026-12-06T23:00:00+09:00",
+      "timezone": "Asia/Tokyo",
+      "difficulty": "advanced",
+      "rating_range": {
+        "min": 1200,
+        "max": 2799,
+        "scale": "atcoder",
+        "status": "demo_estimate",
+        "note": "Illustrative range for a contest of this style, not an official figure."
+      },
+      "topics": [
+        "number_theory",
+        "combinatorics",
+        "dynamic_programming",
+        "advanced_dp",
+        "game_theory",
+        "segment_trees"
+      ],
+      "eligibility": "Open to all registered users of the platform (demo text; check the real contest page).",
+      "registration_url": "https://atcoder.jp/contests/",
+      "source": {
+        "name": "AtCoder contests page",
+        "url": "https://atcoder.jp/contests/"
+      },
+      "last_verified": null,
+      "data_status": "demo",
+      "format": "individual",
+      "team_size": 1,
+      "languages": [
+        "C++",
+        "Python",
+        "Java",
+        "Rust",
+        "Go",
+        "Kotlin"
+      ],
+      "career_tags": [
+        "software_engineering",
+        "research_higher_studies"
+      ],
+      "rated": true,
+      "notes": ""
+    },
+    {
+      "contest_id": "DEMO-CF-DIV1-A",
+      "name": "Codeforces Div. 1-style round (DEMO)",
+      "platform": "Codeforces",
+      "series": "codeforces_div1",
+      "contest_url": "https://codeforces.com/contests",
+      "start": "2026-12-11T20:05:00+05:30",
+      "end": "2026-12-11T22:35:00+05:30",
+      "timezone": "Asia/Kolkata",
+      "difficulty": "advanced",
+      "rating_range": {
+        "min": 1900,
+        "max": 3500,
+        "scale": "codeforces",
+        "status": "demo_estimate",
+        "note": "Illustrative range for a contest of this style, not an official figure."
+      },
+      "topics": [
+        "advanced_dp",
+        "segment_trees",
+        "advanced_graphs",
+        "string_algorithms",
+        "combinatorics",
+        "geometry"
+      ],
+      "eligibility": "Open to all registered users of the platform (demo text; check the real contest page).",
+      "registration_url": "https://codeforces.com/contests",
+      "source": {
+        "name": "Codeforces contests page",
+        "url": "https://codeforces.com/contests"
+      },
+      "last_verified": null,
+      "data_status": "demo",
+      "format": "individual",
+      "team_size": 1,
+      "languages": [
+        "any"
+      ],
+      "career_tags": [
+        "software_engineering",
+        "research_higher_studies"
+      ],
+      "rated": true,
+      "notes": ""
+    },
+    {
+      "contest_id": "DEMO-ICPC-PRELIM",
+      "name": "ICPC Asia regional preliminary-style round (DEMO)",
+      "platform": "ICPC",
+      "series": "icpc_regional",
+      "contest_url": "https://icpc.global/",
+      "start": "2026-12-13T14:00:00+05:30",
+      "end": "2026-12-13T17:00:00+05:30",
+      "timezone": "Asia/Kolkata",
+      "difficulty": "intermediate",
+      "rating_range": null,
+      "topics": [
+        "greedy",
+        "binary_search",
+        "graph_traversal",
+        "shortest_paths",
+        "dynamic_programming",
+        "number_theory",
+        "dsu"
+      ],
+      "eligibility": "Teams of three university students with a coach; eligibility rules are set by ICPC each year (demo text; check the official rules).",
+      "registration_url": "https://icpc.global/",
+      "source": {
+        "name": "ICPC official site",
+        "url": "https://icpc.global/"
+      },
+      "last_verified": null,
+      "data_status": "demo",
+      "format": "team",
+      "team_size": 3,
+      "languages": [
+        "C",
+        "C++",
+        "Java",
+        "Python",
+        "Kotlin"
+      ],
+      "career_tags": [
+        "software_engineering",
+        "research_higher_studies"
+      ],
+      "rated": false,
+      "notes": ""
+    },
+    {
+      "contest_id": "DEMO-CC-LONG-A",
+      "name": "CodeChef weekend practice round (DEMO)",
+      "platform": "CodeChef",
+      "series": "codechef_practice",
+      "contest_url": "https://www.codechef.com/contests",
+      "start": "2026-12-19T20:00:00+05:30",
+      "end": "2026-12-21T20:00:00+05:30",
+      "timezone": "Asia/Kolkata",
+      "difficulty": "beginner",
+      "rating_range": {
+        "min": 0,
+        "max": 1600,
+        "scale": "codechef",
+        "status": "demo_estimate",
+        "note": "Illustrative range for a contest of this style, not an official figure."
+      },
+      "topics": [
+        "implementation",
+        "sorting",
+        "greedy",
+        "hashing",
+        "prefix_sums",
+        "recursion_backtracking"
+      ],
+      "eligibility": "Open to all registered users of the platform (demo text; check the real contest page).",
+      "registration_url": "https://www.codechef.com/contests",
+      "source": {
+        "name": "CodeChef contests page",
+        "url": "https://www.codechef.com/contests"
+      },
+      "last_verified": null,
+      "data_status": "demo",
+      "format": "individual",
+      "team_size": 1,
+      "languages": [
+        "any"
+      ],
+      "career_tags": [
+        "software_engineering"
+      ],
+      "rated": false,
+      "notes": "A long, unrated format suited to learning at your own pace."
+    },
+    {
+      "contest_id": "DEMO-CF-EDU-A",
+      "name": "Codeforces Educational-style round (DEMO)",
+      "platform": "Codeforces",
+      "series": "codeforces_educational",
+      "contest_url": "https://codeforces.com/contests",
+      "start": "2027-01-08T20:05:00+05:30",
+      "end": "2027-01-08T22:05:00+05:30",
+      "timezone": "Asia/Kolkata",
+      "difficulty": "intermediate",
+      "rating_range": {
+        "min": 1100,
+        "max": 2100,
+        "scale": "codeforces",
+        "status": "demo_estimate",
+        "note": "Illustrative range for a contest of this style, not an official figure."
+      },
+      "topics": [
+        "binary_search",
+        "two_pointers",
+        "dynamic_programming",
+        "graph_traversal",
+        "dsu",
+        "segment_trees"
+      ],
+      "eligibility": "Open to all registered users of the platform (demo text; check the real contest page).",
+      "registration_url": "https://codeforces.com/contests",
+      "source": {
+        "name": "Codeforces contests page",
+        "url": "https://codeforces.com/contests"
+      },
+      "last_verified": null,
+      "data_status": "demo",
+      "format": "individual",
+      "team_size": 1,
+      "languages": [
+        "any"
+      ],
+      "career_tags": [
+        "software_engineering"
+      ],
+      "rated": true,
+      "notes": ""
+    },
+    {
+      "contest_id": "DEMO-CF-DIV3-OLD",
+      "name": "Codeforces Div. 3-style round (past sample) (DEMO)",
+      "platform": "Codeforces",
+      "series": "codeforces_div3",
+      "contest_url": "https://codeforces.com/contests",
+      "start": "2026-10-21T20:05:00+05:30",
+      "end": "2026-10-21T22:20:00+05:30",
+      "timezone": "Asia/Kolkata",
+      "difficulty": "beginner",
+      "rating_range": {
+        "min": 0,
+        "max": 1600,
+        "scale": "codeforces",
+        "status": "demo_estimate",
+        "note": "Illustrative range for a contest of this style, not an official figure."
+      },
+      "topics": [
+        "implementation",
+        "sorting",
+        "greedy",
+        "binary_search"
+      ],
+      "eligibility": "Open to all registered users of the platform (demo text; check the real contest page).",
+      "registration_url": "https://codeforces.com/contests",
+      "source": {
+        "name": "Codeforces contests page",
+        "url": "https://codeforces.com/contests"
+      },
+      "last_verified": null,
+      "data_status": "demo",
+      "format": "individual",
+      "team_size": 1,
+      "languages": [
+        "any"
+      ],
+      "career_tags": [
+        "software_engineering"
+      ],
+      "rated": true,
+      "notes": ""
+    },
+    {
+      "contest_id": "DEMO-LC-WEEKLY-OLD",
+      "name": "LeetCode Weekly Contest-style round (past sample) (DEMO)",
+      "platform": "LeetCode",
+      "series": "leetcode_weekly",
+      "contest_url": "https://leetcode.com/contest/",
+      "start": "2026-11-01T08:00:00+05:30",
+      "end": "2026-11-01T09:30:00+05:30",
+      "timezone": "Asia/Kolkata",
+      "difficulty": "beginner",
+      "rating_range": {
+        "min": 1200,
+        "max": 1900,
+        "scale": "leetcode",
+        "status": "demo_estimate",
+        "note": "Illustrative range for a contest of this style, not an official figure."
+      },
+      "topics": [
+        "arrays_and_strings_basics",
+        "hashing",
+        "two_pointers",
+        "interview_patterns"
+      ],
+      "eligibility": "Open to all registered users of the platform (demo text; check the real contest page).",
+      "registration_url": "https://leetcode.com/contest/",
+      "source": {
+        "name": "LeetCode contest page",
+        "url": "https://leetcode.com/contest/"
+      },
+      "last_verified": null,
+      "data_status": "demo",
+      "format": "individual",
+      "team_size": 1,
+      "languages": [
+        "C++",
+        "Java",
+        "Python",
+        "JavaScript",
+        "Go",
+        "Kotlin",
+        "C#"
+      ],
+      "career_tags": [
+        "software_engineering"
+      ],
+      "rated": true,
+      "notes": ""
+    }
+  ]
+}

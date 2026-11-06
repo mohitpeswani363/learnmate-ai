@@ -1,0 +1,324 @@
+{
+  "_meta": {
+    "version": "2026.11.1",
+    "description": "Keyword -> taxonomy skill map for matching job descriptions. Matching is literal and approximate; it is not how employers screen resumes."
+  },
+  "keywords": {
+    "programming": [
+      "python",
+      "java",
+      "c++",
+      "c#",
+      "golang",
+      "go",
+      "javascript",
+      "typescript",
+      "kotlin",
+      "swift",
+      "rust",
+      "coding",
+      "object oriented",
+      "oop"
+    ],
+    "data_structures": [
+      "data structures",
+      "dsa",
+      "arrays",
+      "linked list",
+      "trees",
+      "graphs",
+      "hash map",
+      "hashing"
+    ],
+    "algorithms": [
+      "algorithms",
+      "algorithmic",
+      "dynamic programming",
+      "complexity",
+      "big o",
+      "sorting"
+    ],
+    "databases": [
+      "sql",
+      "mysql",
+      "postgresql",
+      "postgres",
+      "mongodb",
+      "nosql",
+      "database",
+      "dbms"
+    ],
+    "operating_systems": [
+      "operating systems",
+      "linux",
+      "unix",
+      "concurrency",
+      "multithreading",
+      "kernel"
+    ],
+    "computer_networks": [
+      "networking",
+      "tcp/ip",
+      "tcp",
+      "http",
+      "dns",
+      "network protocols"
+    ],
+    "software_tools": [
+      "git",
+      "github",
+      "docker",
+      "ci/cd",
+      "unit testing",
+      "testing",
+      "agile",
+      "jira",
+      "debugging"
+    ],
+    "machine_learning": [
+      "machine learning",
+      "ml",
+      "scikit-learn",
+      "sklearn",
+      "regression",
+      "classification",
+      "xgboost"
+    ],
+    "deep_learning": [
+      "deep learning",
+      "pytorch",
+      "tensorflow",
+      "neural network",
+      "neural networks",
+      "cnn",
+      "transformers",
+      "nlp",
+      "computer vision",
+      "llm"
+    ],
+    "data_processing": [
+      "pandas",
+      "numpy",
+      "etl",
+      "data cleaning",
+      "data pipeline",
+      "spark"
+    ],
+    "statistics": [
+      "statistics",
+      "statistical",
+      "hypothesis testing",
+      "a/b testing",
+      "a/b test",
+      "regression analysis"
+    ],
+    "probability": [
+      "probability"
+    ],
+    "linear_algebra": [
+      "linear algebra"
+    ],
+    "analytics": [
+      "analytics",
+      "excel",
+      "power bi",
+      "tableau",
+      "dashboard",
+      "dashboards",
+      "kpi",
+      "metrics",
+      "data analysis"
+    ],
+    "security_fundamentals": [
+      "security",
+      "cybersecurity",
+      "penetration testing",
+      "owasp",
+      "cryptography",
+      "vulnerability"
+    ],
+    "cloud_computing": [
+      "aws",
+      "azure",
+      "gcp",
+      "google cloud",
+      "cloud",
+      "kubernetes",
+      "terraform",
+      "devops"
+    ],
+    "web_development": [
+      "react",
+      "angular",
+      "vue",
+      "node.js",
+      "nodejs",
+      "django",
+      "flask",
+      "html",
+      "css",
+      "rest api",
+      "rest apis",
+      "frontend",
+      "front-end",
+      "backend",
+      "back-end",
+      "full stack",
+      "full-stack",
+      "web"
+    ],
+    "mobile_development": [
+      "android",
+      "ios",
+      "flutter",
+      "react native",
+      "mobile app",
+      "mobile"
+    ],
+    "embedded_systems": [
+      "embedded",
+      "microcontroller",
+      "firmware",
+      "rtos",
+      "arduino",
+      "fpga"
+    ],
+    "computer_architecture": [
+      "computer architecture",
+      "verilog",
+      "assembly"
+    ],
+    "product_thinking": [
+      "product management",
+      "product sense",
+      "roadmap",
+      "prioritisation",
+      "prioritization",
+      "product"
+    ],
+    "user_research": [
+      "user research",
+      "usability",
+      "user interviews",
+      "customer research"
+    ],
+    "business_fundamentals": [
+      "business",
+      "business model",
+      "unit economics",
+      "p&l"
+    ],
+    "business_strategy": [
+      "strategy",
+      "strategic",
+      "market entry",
+      "competitive analysis",
+      "case interview"
+    ],
+    "finance_fundamentals": [
+      "finance",
+      "financial modelling",
+      "financial modeling",
+      "valuation",
+      "accounting",
+      "investment"
+    ],
+    "marketing_fundamentals": [
+      "marketing",
+      "seo",
+      "branding",
+      "campaign",
+      "campaigns",
+      "growth",
+      "social media"
+    ],
+    "operations_management": [
+      "operations",
+      "supply chain",
+      "logistics",
+      "process improvement",
+      "six sigma"
+    ],
+    "design_fundamentals": [
+      "figma",
+      "ui",
+      "ux",
+      "prototyping",
+      "wireframes",
+      "visual design",
+      "design"
+    ],
+    "economics": [
+      "economics",
+      "econometrics"
+    ],
+    "public_policy": [
+      "policy",
+      "public policy",
+      "governance"
+    ],
+    "research_methods": [
+      "research",
+      "publications",
+      "literature review",
+      "experiments"
+    ],
+    "quantitative_aptitude": [
+      "aptitude",
+      "quantitative",
+      "guesstimates",
+      "mental math"
+    ],
+    "communication": [
+      "communication",
+      "written communication",
+      "verbal communication",
+      "stakeholder",
+      "stakeholders",
+      "presentation",
+      "presentations"
+    ],
+    "problem_solving": [
+      "problem solving",
+      "problem-solving",
+      "analytical skills",
+      "analytical"
+    ]
+  },
+  "soft_keywords": {
+    "teamwork": [
+      "teamwork",
+      "team player",
+      "collaboration",
+      "collaborative",
+      "cross-functional"
+    ],
+    "leadership": [
+      "leadership",
+      "lead",
+      "ownership",
+      "mentor"
+    ],
+    "time_management": [
+      "time management",
+      "deadlines",
+      "multitask",
+      "fast-paced"
+    ],
+    "critical_thinking": [
+      "critical thinking"
+    ],
+    "negotiation": [
+      "negotiation",
+      "negotiate"
+    ],
+    "public_speaking": [
+      "public speaking"
+    ],
+    "professional_writing": [
+      "documentation",
+      "technical writing",
+      "writing"
+    ]
+  }
+}

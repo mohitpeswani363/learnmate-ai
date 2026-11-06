@@ -1,0 +1,399 @@
+{
+  "_meta": {
+    "description": "LearnMate AI skills taxonomy. This is a LearnMate-defined taxonomy, NOT an IIT Patna publication. Course-to-skill links in courses.json are derived by LearnMate from official syllabus topics and are marked as derived mappings.",
+    "prerequisites_note": "'prerequisites' and 'parent' are LearnMate pedagogical guidance used for ordering learning and testing. They are NOT institute course prerequisites.",
+    "schema_version": 2,
+    "last_updated": "2026-11-06"
+  },
+  "skills": [
+    {
+      "id": "programming",
+      "name": "Programming",
+      "category": "technical_core",
+      "description": "Writing, structuring, debugging and testing programs.",
+      "placement_relevance": "high",
+      "parent": null,
+      "prerequisites": []
+    },
+    {
+      "id": "data_structures",
+      "name": "Data Structures",
+      "category": "technical_core",
+      "description": "Arrays, lists, stacks, queues, trees, graphs, hashing and their trade-offs.",
+      "placement_relevance": "high",
+      "parent": null,
+      "prerequisites": [
+        "programming"
+      ]
+    },
+    {
+      "id": "algorithms",
+      "name": "Algorithms",
+      "category": "technical_core",
+      "description": "Algorithm design paradigms, complexity analysis, sorting, searching and graph algorithms.",
+      "placement_relevance": "high",
+      "parent": null,
+      "prerequisites": [
+        "data_structures"
+      ]
+    },
+    {
+      "id": "mathematics",
+      "name": "Mathematics",
+      "category": "foundations",
+      "description": "Calculus, linear algebra, probability, statistics and discrete mathematics.",
+      "placement_relevance": "medium",
+      "parent": null,
+      "prerequisites": []
+    },
+    {
+      "id": "databases",
+      "name": "Databases",
+      "category": "technical_core",
+      "description": "Relational design, normalisation, SQL and data warehousing.",
+      "placement_relevance": "high",
+      "parent": null,
+      "prerequisites": []
+    },
+    {
+      "id": "operating_systems",
+      "name": "Operating Systems",
+      "category": "technical_core",
+      "description": "Processes, threads, scheduling, memory management, concurrency and file systems.",
+      "placement_relevance": "high",
+      "parent": null,
+      "prerequisites": [
+        "programming"
+      ]
+    },
+    {
+      "id": "computer_networks",
+      "name": "Computer Networks",
+      "category": "technical_core",
+      "description": "Layered network architecture and protocols.",
+      "placement_relevance": "high",
+      "parent": null,
+      "prerequisites": []
+    },
+    {
+      "id": "computer_architecture",
+      "name": "Computer Architecture",
+      "category": "technical_core",
+      "description": "Digital logic, processor design, pipelining and memory hierarchy.",
+      "placement_relevance": "medium",
+      "parent": null,
+      "prerequisites": []
+    },
+    {
+      "id": "theory_of_computation",
+      "name": "Theory of Computation",
+      "category": "foundations",
+      "description": "Automata, formal languages, decidability and complexity classes.",
+      "placement_relevance": "low",
+      "parent": null,
+      "prerequisites": [
+        "mathematics"
+      ]
+    },
+    {
+      "id": "software_tools",
+      "name": "Software Tools and Development",
+      "category": "technical_applied",
+      "description": "Shell scripting, version control, development environments and application development.",
+      "placement_relevance": "medium",
+      "parent": null,
+      "prerequisites": [
+        "programming"
+      ]
+    },
+    {
+      "id": "communication",
+      "name": "Communication",
+      "category": "professional",
+      "description": "Written and spoken professional communication.",
+      "placement_relevance": "high",
+      "parent": null,
+      "prerequisites": []
+    },
+    {
+      "id": "problem_solving",
+      "name": "Problem Solving",
+      "category": "cross_cutting",
+      "description": "Formalising problems and constructing correct, efficient solutions.",
+      "placement_relevance": "high",
+      "parent": null,
+      "prerequisites": []
+    },
+    {
+      "id": "linear_algebra",
+      "name": "Linear Algebra",
+      "category": "foundations",
+      "description": "Vectors, matrices, linear transformations, eigenvalues.",
+      "placement_relevance": "medium",
+      "parent": "mathematics",
+      "prerequisites": []
+    },
+    {
+      "id": "probability",
+      "name": "Probability",
+      "category": "foundations",
+      "description": "Random variables, distributions, expectation and variance.",
+      "placement_relevance": "medium",
+      "parent": "mathematics",
+      "prerequisites": []
+    },
+    {
+      "id": "statistics",
+      "name": "Statistics",
+      "category": "foundations",
+      "description": "Sampling, estimation and hypothesis testing.",
+      "placement_relevance": "medium",
+      "parent": "mathematics",
+      "prerequisites": [
+        "probability"
+      ]
+    },
+    {
+      "id": "machine_learning",
+      "name": "Machine Learning",
+      "category": "technical_applied",
+      "description": "Supervised and unsupervised learning, model evaluation and regularisation.",
+      "placement_relevance": "medium",
+      "parent": null,
+      "prerequisites": [
+        "programming",
+        "linear_algebra",
+        "probability",
+        "statistics"
+      ]
+    },
+    {
+      "id": "deep_learning",
+      "name": "Deep Learning",
+      "category": "technical_applied",
+      "description": "Neural networks, training and common architectures.",
+      "placement_relevance": "medium",
+      "parent": null,
+      "prerequisites": [
+        "machine_learning"
+      ]
+    },
+    {
+      "id": "data_processing",
+      "name": "Data Processing",
+      "category": "technical_applied",
+      "description": "Cleaning, transforming and preparing data; ETL pipelines.",
+      "placement_relevance": "medium",
+      "parent": null,
+      "prerequisites": [
+        "programming",
+        "databases"
+      ]
+    },
+    {
+      "id": "security_fundamentals",
+      "name": "Security Fundamentals",
+      "category": "technical_applied",
+      "description": "Threats, cryptography basics, secure systems and network security.",
+      "placement_relevance": "medium",
+      "parent": null,
+      "prerequisites": [
+        "operating_systems",
+        "computer_networks"
+      ]
+    },
+    {
+      "id": "product_thinking",
+      "name": "Product Thinking",
+      "category": "professional",
+      "description": "Defining user problems, prioritising features and measuring outcomes.",
+      "placement_relevance": "medium",
+      "parent": null,
+      "prerequisites": []
+    },
+    {
+      "id": "analytics",
+      "name": "Analytics",
+      "category": "professional",
+      "description": "Using data and metrics to answer business and product questions.",
+      "placement_relevance": "medium",
+      "parent": null,
+      "prerequisites": [
+        "statistics"
+      ]
+    },
+    {
+      "id": "business_fundamentals",
+      "name": "Business Fundamentals",
+      "category": "professional",
+      "description": "Markets, business models, unit economics and strategy basics.",
+      "placement_relevance": "medium",
+      "parent": null,
+      "prerequisites": []
+    },
+    {
+      "id": "user_research",
+      "name": "User Research",
+      "category": "professional",
+      "description": "Interviews, surveys and usability testing to understand users.",
+      "placement_relevance": "medium",
+      "parent": null,
+      "prerequisites": [
+        "communication"
+      ]
+    },
+    {
+      "id": "research_methods",
+      "name": "Research Methods",
+      "category": "professional",
+      "description": "Reading literature, designing experiments and writing up results.",
+      "placement_relevance": "low",
+      "parent": null,
+      "prerequisites": [
+        "mathematics",
+        "communication"
+      ]
+    },
+    {
+      "id": "cloud_computing",
+      "name": "Cloud Computing",
+      "category": "technical",
+      "description": "Deploying and running software on cloud platforms: compute, storage, networking, containers.",
+      "placement_relevance": "medium",
+      "parent": null,
+      "prerequisites": [
+        "operating_systems",
+        "computer_networks"
+      ]
+    },
+    {
+      "id": "web_development",
+      "name": "Web Development",
+      "category": "technical",
+      "description": "Building web front ends and back ends: HTML/CSS/JS, HTTP APIs, a web framework.",
+      "placement_relevance": "high",
+      "parent": null,
+      "prerequisites": [
+        "programming"
+      ]
+    },
+    {
+      "id": "mobile_development",
+      "name": "Mobile App Development",
+      "category": "technical",
+      "description": "Building Android or iOS apps, or cross-platform apps.",
+      "placement_relevance": "medium",
+      "parent": null,
+      "prerequisites": [
+        "programming"
+      ]
+    },
+    {
+      "id": "embedded_systems",
+      "name": "Embedded Systems",
+      "category": "technical",
+      "description": "Programming microcontrollers and hardware-near software under resource limits.",
+      "placement_relevance": "medium",
+      "parent": null,
+      "prerequisites": [
+        "computer_architecture",
+        "programming"
+      ]
+    },
+    {
+      "id": "finance_fundamentals",
+      "name": "Finance Fundamentals",
+      "category": "professional",
+      "description": "Financial statements, time value of money, valuation basics and markets.",
+      "placement_relevance": "medium",
+      "parent": null,
+      "prerequisites": [
+        "mathematics"
+      ]
+    },
+    {
+      "id": "marketing_fundamentals",
+      "name": "Marketing Fundamentals",
+      "category": "professional",
+      "description": "Segmentation, positioning, channels, campaigns and marketing metrics.",
+      "placement_relevance": "medium",
+      "parent": null,
+      "prerequisites": [
+        "business_fundamentals"
+      ]
+    },
+    {
+      "id": "operations_management",
+      "name": "Operations Management",
+      "category": "professional",
+      "description": "Processes, supply chains, capacity, quality and operational metrics.",
+      "placement_relevance": "medium",
+      "parent": null,
+      "prerequisites": [
+        "business_fundamentals"
+      ]
+    },
+    {
+      "id": "business_strategy",
+      "name": "Business Strategy",
+      "category": "professional",
+      "description": "Competitive analysis, frameworks and structured business problem solving.",
+      "placement_relevance": "medium",
+      "parent": null,
+      "prerequisites": [
+        "business_fundamentals"
+      ]
+    },
+    {
+      "id": "economics",
+      "name": "Economics",
+      "category": "professional",
+      "description": "Micro and macro economic reasoning: markets, incentives, policy effects.",
+      "placement_relevance": "low",
+      "parent": null,
+      "prerequisites": [
+        "mathematics"
+      ]
+    },
+    {
+      "id": "design_fundamentals",
+      "name": "Design Fundamentals",
+      "category": "professional",
+      "description": "Visual and interaction design: layout, typography, prototyping, usability.",
+      "placement_relevance": "medium",
+      "parent": null,
+      "prerequisites": []
+    },
+    {
+      "id": "public_policy",
+      "name": "Public Policy",
+      "category": "professional",
+      "description": "How policy is made, analysed and evaluated; reading policy documents.",
+      "placement_relevance": "low",
+      "parent": null,
+      "prerequisites": [
+        "economics"
+      ]
+    },
+    {
+      "id": "quantitative_aptitude",
+      "name": "Quantitative Aptitude",
+      "category": "exam",
+      "description": "Arithmetic, data interpretation and reasoning as tested in aptitude rounds and exams.",
+      "placement_relevance": "medium",
+      "parent": null,
+      "prerequisites": [
+        "mathematics"
+      ]
+    },
+    {
+      "id": "general_awareness",
+      "name": "General Awareness",
+      "category": "exam",
+      "description": "Current affairs, polity, history, geography and economy for competitive exams.",
+      "placement_relevance": "low",
+      "parent": null,
+      "prerequisites": []
+    }
+  ]
+}

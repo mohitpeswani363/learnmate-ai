@@ -1,0 +1,900 @@
+{
+  "_meta": {
+    "version": "2026.11.2",
+    "disclaimer": "GUIDANCE ONLY. These mappings are LearnMate's editable starting point for planning. They are not universal hiring requirements, not IIT Patna requirements, and not a guarantee of any internship, placement or admission outcome.",
+    "levels": {
+      "foundation": {
+        "target_score": 50,
+        "meaning": "Can explain and apply the basics with some help."
+      },
+      "intermediate": {
+        "target_score": 65,
+        "meaning": "Can solve typical problems independently."
+      },
+      "advanced": {
+        "target_score": 80,
+        "meaning": "Can handle harder, unfamiliar problems reliably."
+      }
+    },
+    "relevance": {
+      "core": {
+        "weight": 1.0,
+        "meaning": "Central to the goal."
+      },
+      "important": {
+        "weight": 0.7,
+        "meaning": "Regularly needed."
+      },
+      "useful": {
+        "weight": 0.4,
+        "meaning": "Helps, but can come later."
+      }
+    },
+    "how_to_edit": "Add or change entries under 'goals'. Each skill_id must exist in skills.json. Set status to 'defined' when a goal's list is ready; 'not_defined' goals produce no requirements."
+  },
+  "goals": {
+    "software_engineering": {
+      "label": "Software Engineering",
+      "status": "defined",
+      "skills": [
+        {
+          "skill_id": "programming",
+          "level": "advanced",
+          "relevance": "core",
+          "why": "Interviews and daily work are mostly writing correct code."
+        },
+        {
+          "skill_id": "data_structures",
+          "level": "advanced",
+          "relevance": "core",
+          "why": "Coding interviews rely heavily on DSA."
+        },
+        {
+          "skill_id": "algorithms",
+          "level": "advanced",
+          "relevance": "core",
+          "why": "Coding interviews rely heavily on DSA."
+        },
+        {
+          "skill_id": "problem_solving",
+          "level": "intermediate",
+          "relevance": "core",
+          "why": "Breaking down unfamiliar problems is tested in every round."
+        },
+        {
+          "skill_id": "databases",
+          "level": "intermediate",
+          "relevance": "important",
+          "why": "DBMS is a common CS-fundamentals interview topic."
+        },
+        {
+          "skill_id": "operating_systems",
+          "level": "intermediate",
+          "relevance": "important",
+          "why": "OS is a common CS-fundamentals interview topic."
+        },
+        {
+          "skill_id": "computer_networks",
+          "level": "foundation",
+          "relevance": "important",
+          "why": "Networking basics come up in fundamentals rounds."
+        },
+        {
+          "skill_id": "software_tools",
+          "level": "intermediate",
+          "relevance": "important",
+          "why": "Projects, Git and tooling show practical development skill."
+        }
+      ]
+    },
+    "ai_ml": {
+      "label": "AI/ML",
+      "status": "defined",
+      "skills": [
+        {
+          "skill_id": "programming",
+          "level": "intermediate",
+          "relevance": "core",
+          "why": "ML work is implemented in code."
+        },
+        {
+          "skill_id": "linear_algebra",
+          "level": "intermediate",
+          "relevance": "core",
+          "why": "Models are built on vectors and matrices."
+        },
+        {
+          "skill_id": "probability",
+          "level": "intermediate",
+          "relevance": "core",
+          "why": "Uncertainty and likelihood underpin most models."
+        },
+        {
+          "skill_id": "statistics",
+          "level": "intermediate",
+          "relevance": "core",
+          "why": "Needed to evaluate models and data honestly."
+        },
+        {
+          "skill_id": "machine_learning",
+          "level": "intermediate",
+          "relevance": "core",
+          "why": "The central subject of the field."
+        },
+        {
+          "skill_id": "deep_learning",
+          "level": "foundation",
+          "relevance": "important",
+          "why": "Widely used in modern AI roles."
+        },
+        {
+          "skill_id": "data_processing",
+          "level": "intermediate",
+          "relevance": "important",
+          "why": "Most practical ML time goes into preparing data."
+        }
+      ]
+    },
+    "data_science": {
+      "label": "Data Science",
+      "status": "defined",
+      "skills": [
+        {
+          "skill_id": "programming",
+          "level": "intermediate",
+          "relevance": "core",
+          "why": "Analysis is done in code."
+        },
+        {
+          "skill_id": "statistics",
+          "level": "intermediate",
+          "relevance": "core",
+          "why": "Drawing valid conclusions from data."
+        },
+        {
+          "skill_id": "probability",
+          "level": "intermediate",
+          "relevance": "core",
+          "why": "Foundation for statistics and modelling."
+        },
+        {
+          "skill_id": "databases",
+          "level": "intermediate",
+          "relevance": "core",
+          "why": "SQL is used to get most data."
+        },
+        {
+          "skill_id": "data_processing",
+          "level": "intermediate",
+          "relevance": "core",
+          "why": "Cleaning and shaping data is daily work."
+        },
+        {
+          "skill_id": "machine_learning",
+          "level": "foundation",
+          "relevance": "important",
+          "why": "Common modelling toolkit."
+        },
+        {
+          "skill_id": "analytics",
+          "level": "intermediate",
+          "relevance": "important",
+          "why": "Turning numbers into decisions."
+        },
+        {
+          "skill_id": "communication",
+          "level": "intermediate",
+          "relevance": "important",
+          "why": "Findings must be explained to others."
+        }
+      ]
+    },
+    "cybersecurity": {
+      "label": "Cybersecurity",
+      "status": "defined",
+      "skills": [
+        {
+          "skill_id": "operating_systems",
+          "level": "intermediate",
+          "relevance": "core",
+          "why": "Most attacks and defences live at the OS level."
+        },
+        {
+          "skill_id": "computer_networks",
+          "level": "intermediate",
+          "relevance": "core",
+          "why": "Network protocols are a primary attack surface."
+        },
+        {
+          "skill_id": "security_fundamentals",
+          "level": "intermediate",
+          "relevance": "core",
+          "why": "The central subject of the field."
+        },
+        {
+          "skill_id": "programming",
+          "level": "intermediate",
+          "relevance": "important",
+          "why": "Needed for tooling, analysis and secure code."
+        },
+        {
+          "skill_id": "mathematics",
+          "level": "foundation",
+          "relevance": "useful",
+          "why": "Helps with cryptography."
+        }
+      ]
+    },
+    "product_management": {
+      "label": "Product Management",
+      "status": "defined",
+      "skills": [
+        {
+          "skill_id": "communication",
+          "level": "advanced",
+          "relevance": "core",
+          "why": "PMs align teams and stakeholders."
+        },
+        {
+          "skill_id": "product_thinking",
+          "level": "intermediate",
+          "relevance": "core",
+          "why": "Choosing what to build and why."
+        },
+        {
+          "skill_id": "analytics",
+          "level": "intermediate",
+          "relevance": "core",
+          "why": "Decisions are measured with data."
+        },
+        {
+          "skill_id": "business_fundamentals",
+          "level": "foundation",
+          "relevance": "important",
+          "why": "Products must make business sense."
+        },
+        {
+          "skill_id": "user_research",
+          "level": "intermediate",
+          "relevance": "important",
+          "why": "Understanding users drives good decisions."
+        },
+        {
+          "skill_id": "problem_solving",
+          "level": "intermediate",
+          "relevance": "important",
+          "why": "Case and product-sense interviews test structured thinking."
+        }
+      ]
+    },
+    "research_higher_studies": {
+      "label": "Research and Higher Studies",
+      "status": "defined",
+      "skills": [
+        {
+          "skill_id": "mathematics",
+          "level": "advanced",
+          "relevance": "core",
+          "why": "Graduate-level CS relies on mathematical maturity."
+        },
+        {
+          "skill_id": "algorithms",
+          "level": "advanced",
+          "relevance": "core",
+          "why": "Core to most CS research areas and entrance exams."
+        },
+        {
+          "skill_id": "theory_of_computation",
+          "level": "intermediate",
+          "relevance": "important",
+          "why": "Common in graduate coursework and exams."
+        },
+        {
+          "skill_id": "research_methods",
+          "level": "intermediate",
+          "relevance": "core",
+          "why": "Reading papers and running experiments."
+        },
+        {
+          "skill_id": "communication",
+          "level": "intermediate",
+          "relevance": "important",
+          "why": "Writing papers and statements of purpose."
+        }
+      ]
+    },
+    "core_engineering": {
+      "label": "Core Engineering (systems)",
+      "status": "defined",
+      "skills": [
+        {
+          "skill_id": "operating_systems",
+          "level": "advanced",
+          "relevance": "core",
+          "why": "Systems roles work close to the OS."
+        },
+        {
+          "skill_id": "computer_architecture",
+          "level": "advanced",
+          "relevance": "core",
+          "why": "Performance depends on the hardware."
+        },
+        {
+          "skill_id": "computer_networks",
+          "level": "intermediate",
+          "relevance": "important",
+          "why": "Distributed systems and networking roles."
+        },
+        {
+          "skill_id": "programming",
+          "level": "advanced",
+          "relevance": "core",
+          "why": "Systems code in C/C++/Rust."
+        },
+        {
+          "skill_id": "theory_of_computation",
+          "level": "foundation",
+          "relevance": "useful",
+          "why": "Compilers and formal methods roles."
+        },
+        {
+          "skill_id": "embedded_systems",
+          "level": "foundation",
+          "relevance": "useful",
+          "why": "Hardware-near software roles."
+        }
+      ]
+    },
+    "consulting": {
+      "label": "Management Consulting",
+      "status": "defined",
+      "skills": [
+        {
+          "skill_id": "problem_solving",
+          "level": "advanced",
+          "relevance": "core",
+          "why": "Case interviews test structured problem solving."
+        },
+        {
+          "skill_id": "communication",
+          "level": "advanced",
+          "relevance": "core",
+          "why": "Consultants present to clients and teams."
+        },
+        {
+          "skill_id": "business_strategy",
+          "level": "intermediate",
+          "relevance": "core",
+          "why": "Frameworks and competitive analysis."
+        },
+        {
+          "skill_id": "analytics",
+          "level": "intermediate",
+          "relevance": "important",
+          "why": "Quantitative case questions and data-backed recommendations."
+        },
+        {
+          "skill_id": "business_fundamentals",
+          "level": "intermediate",
+          "relevance": "important",
+          "why": "Industries, business models and unit economics."
+        },
+        {
+          "skill_id": "quantitative_aptitude",
+          "level": "intermediate",
+          "relevance": "important",
+          "why": "Mental maths and estimation in cases."
+        }
+      ]
+    },
+    "finance": {
+      "label": "Finance",
+      "status": "defined",
+      "skills": [
+        {
+          "skill_id": "finance_fundamentals",
+          "level": "intermediate",
+          "relevance": "core",
+          "why": "The central subject of the path."
+        },
+        {
+          "skill_id": "mathematics",
+          "level": "intermediate",
+          "relevance": "core",
+          "why": "Financial models are mathematical."
+        },
+        {
+          "skill_id": "statistics",
+          "level": "intermediate",
+          "relevance": "important",
+          "why": "Risk and returns are statistical."
+        },
+        {
+          "skill_id": "analytics",
+          "level": "intermediate",
+          "relevance": "important",
+          "why": "Spreadsheet and data analysis."
+        },
+        {
+          "skill_id": "economics",
+          "level": "foundation",
+          "relevance": "important",
+          "why": "Markets respond to economic conditions."
+        },
+        {
+          "skill_id": "programming",
+          "level": "foundation",
+          "relevance": "useful",
+          "why": "Quant and fintech roles add coding."
+        }
+      ]
+    },
+    "business_entrepreneurship": {
+      "label": "Entrepreneurship",
+      "status": "defined",
+      "skills": [
+        {
+          "skill_id": "business_fundamentals",
+          "level": "intermediate",
+          "relevance": "core",
+          "why": "Business models and unit economics."
+        },
+        {
+          "skill_id": "product_thinking",
+          "level": "intermediate",
+          "relevance": "core",
+          "why": "Deciding what to build."
+        },
+        {
+          "skill_id": "user_research",
+          "level": "intermediate",
+          "relevance": "core",
+          "why": "Talking to customers early."
+        },
+        {
+          "skill_id": "communication",
+          "level": "intermediate",
+          "relevance": "important",
+          "why": "Pitching to users, team and investors."
+        },
+        {
+          "skill_id": "finance_fundamentals",
+          "level": "foundation",
+          "relevance": "important",
+          "why": "Runway, pricing and fundraising basics."
+        },
+        {
+          "skill_id": "programming",
+          "level": "intermediate",
+          "relevance": "useful",
+          "why": "Technical founders build the first version."
+        }
+      ]
+    },
+    "government_examinations": {
+      "label": "Government Examinations",
+      "status": "defined",
+      "skills": [
+        {
+          "skill_id": "quantitative_aptitude",
+          "level": "advanced",
+          "relevance": "core",
+          "why": "Aptitude sections appear in most competitive exams."
+        },
+        {
+          "skill_id": "general_awareness",
+          "level": "intermediate",
+          "relevance": "core",
+          "why": "Current affairs and general studies sections."
+        },
+        {
+          "skill_id": "problem_solving",
+          "level": "intermediate",
+          "relevance": "important",
+          "why": "Reasoning sections."
+        },
+        {
+          "skill_id": "communication",
+          "level": "intermediate",
+          "relevance": "important",
+          "why": "Descriptive papers and interviews."
+        },
+        {
+          "skill_id": "mathematics",
+          "level": "intermediate",
+          "relevance": "useful",
+          "why": "Technical exams such as GATE test engineering mathematics."
+        }
+      ]
+    },
+    "other": {
+      "label": "Other",
+      "status": "not_defined",
+      "skills": []
+    },
+    "cloud_computing": {
+      "label": "Cloud Computing",
+      "status": "defined",
+      "skills": [
+        {
+          "skill_id": "operating_systems",
+          "level": "intermediate",
+          "relevance": "core",
+          "why": "Cloud servers are Linux machines you configure and debug."
+        },
+        {
+          "skill_id": "computer_networks",
+          "level": "intermediate",
+          "relevance": "core",
+          "why": "VPCs, DNS, load balancers and ports are daily work."
+        },
+        {
+          "skill_id": "cloud_computing",
+          "level": "intermediate",
+          "relevance": "core",
+          "why": "The central subject of the path."
+        },
+        {
+          "skill_id": "programming",
+          "level": "intermediate",
+          "relevance": "important",
+          "why": "Automation and infrastructure-as-code are written in code."
+        },
+        {
+          "skill_id": "software_tools",
+          "level": "intermediate",
+          "relevance": "important",
+          "why": "Git, shells and containers are the working tools."
+        },
+        {
+          "skill_id": "databases",
+          "level": "foundation",
+          "relevance": "useful",
+          "why": "Most deployed systems store data."
+        }
+      ]
+    },
+    "web_development": {
+      "label": "Web Development",
+      "status": "defined",
+      "skills": [
+        {
+          "skill_id": "web_development",
+          "level": "advanced",
+          "relevance": "core",
+          "why": "The central subject of the path."
+        },
+        {
+          "skill_id": "programming",
+          "level": "intermediate",
+          "relevance": "core",
+          "why": "Front and back ends are written in code."
+        },
+        {
+          "skill_id": "databases",
+          "level": "intermediate",
+          "relevance": "important",
+          "why": "Web back ends store and query data."
+        },
+        {
+          "skill_id": "computer_networks",
+          "level": "foundation",
+          "relevance": "important",
+          "why": "HTTP, DNS and latency shape web apps."
+        },
+        {
+          "skill_id": "software_tools",
+          "level": "intermediate",
+          "relevance": "important",
+          "why": "Git, package managers and deployment tools."
+        },
+        {
+          "skill_id": "data_structures",
+          "level": "intermediate",
+          "relevance": "useful",
+          "why": "Web roles in placements still include DSA rounds."
+        }
+      ]
+    },
+    "app_development": {
+      "label": "App Development",
+      "status": "defined",
+      "skills": [
+        {
+          "skill_id": "mobile_development",
+          "level": "advanced",
+          "relevance": "core",
+          "why": "The central subject of the path."
+        },
+        {
+          "skill_id": "programming",
+          "level": "intermediate",
+          "relevance": "core",
+          "why": "Apps are written in Kotlin, Swift, Dart or similar."
+        },
+        {
+          "skill_id": "data_structures",
+          "level": "intermediate",
+          "relevance": "important",
+          "why": "App roles in placements still include DSA rounds."
+        },
+        {
+          "skill_id": "databases",
+          "level": "foundation",
+          "relevance": "useful",
+          "why": "Apps store data locally and on servers."
+        },
+        {
+          "skill_id": "software_tools",
+          "level": "intermediate",
+          "relevance": "important",
+          "why": "Git, build tools and app-store release steps."
+        },
+        {
+          "skill_id": "user_research",
+          "level": "foundation",
+          "relevance": "useful",
+          "why": "Good apps start from what users need."
+        }
+      ]
+    },
+    "embedded_systems": {
+      "label": "Embedded Systems",
+      "status": "defined",
+      "skills": [
+        {
+          "skill_id": "embedded_systems",
+          "level": "intermediate",
+          "relevance": "core",
+          "why": "The central subject of the path."
+        },
+        {
+          "skill_id": "computer_architecture",
+          "level": "advanced",
+          "relevance": "core",
+          "why": "Registers, memory maps and interrupts are everyday concepts."
+        },
+        {
+          "skill_id": "programming",
+          "level": "intermediate",
+          "relevance": "core",
+          "why": "Embedded C/C++ under tight limits."
+        },
+        {
+          "skill_id": "operating_systems",
+          "level": "intermediate",
+          "relevance": "important",
+          "why": "RTOS scheduling and concurrency."
+        },
+        {
+          "skill_id": "computer_networks",
+          "level": "foundation",
+          "relevance": "useful",
+          "why": "Connected devices talk over protocols."
+        }
+      ]
+    },
+    "business_analytics": {
+      "label": "Business Analytics",
+      "status": "defined",
+      "skills": [
+        {
+          "skill_id": "analytics",
+          "level": "advanced",
+          "relevance": "core",
+          "why": "Turning business questions into metrics and answers."
+        },
+        {
+          "skill_id": "statistics",
+          "level": "intermediate",
+          "relevance": "core",
+          "why": "Valid conclusions from data."
+        },
+        {
+          "skill_id": "databases",
+          "level": "intermediate",
+          "relevance": "core",
+          "why": "Most analytics starts with SQL."
+        },
+        {
+          "skill_id": "data_processing",
+          "level": "intermediate",
+          "relevance": "important",
+          "why": "Cleaning and shaping real data."
+        },
+        {
+          "skill_id": "business_fundamentals",
+          "level": "foundation",
+          "relevance": "important",
+          "why": "Knowing what the business cares about."
+        },
+        {
+          "skill_id": "communication",
+          "level": "intermediate",
+          "relevance": "important",
+          "why": "Findings only matter if decision makers understand them."
+        }
+      ]
+    },
+    "marketing": {
+      "label": "Marketing",
+      "status": "defined",
+      "skills": [
+        {
+          "skill_id": "marketing_fundamentals",
+          "level": "intermediate",
+          "relevance": "core",
+          "why": "The central subject of the path."
+        },
+        {
+          "skill_id": "communication",
+          "level": "advanced",
+          "relevance": "core",
+          "why": "Messaging and storytelling."
+        },
+        {
+          "skill_id": "analytics",
+          "level": "intermediate",
+          "relevance": "important",
+          "why": "Campaigns are measured with data."
+        },
+        {
+          "skill_id": "user_research",
+          "level": "intermediate",
+          "relevance": "important",
+          "why": "Understanding customers."
+        },
+        {
+          "skill_id": "business_fundamentals",
+          "level": "foundation",
+          "relevance": "important",
+          "why": "Marketing serves business goals."
+        }
+      ]
+    },
+    "operations": {
+      "label": "Operations",
+      "status": "defined",
+      "skills": [
+        {
+          "skill_id": "operations_management",
+          "level": "intermediate",
+          "relevance": "core",
+          "why": "The central subject of the path."
+        },
+        {
+          "skill_id": "analytics",
+          "level": "intermediate",
+          "relevance": "core",
+          "why": "Operations decisions are driven by metrics."
+        },
+        {
+          "skill_id": "problem_solving",
+          "level": "intermediate",
+          "relevance": "important",
+          "why": "Finding and removing bottlenecks."
+        },
+        {
+          "skill_id": "statistics",
+          "level": "foundation",
+          "relevance": "important",
+          "why": "Quality and forecasting rely on statistics."
+        },
+        {
+          "skill_id": "business_fundamentals",
+          "level": "foundation",
+          "relevance": "important",
+          "why": "Costs and service levels."
+        }
+      ]
+    },
+    "strategy": {
+      "label": "Strategy",
+      "status": "defined",
+      "skills": [
+        {
+          "skill_id": "business_strategy",
+          "level": "advanced",
+          "relevance": "core",
+          "why": "The central subject of the path."
+        },
+        {
+          "skill_id": "analytics",
+          "level": "intermediate",
+          "relevance": "core",
+          "why": "Strategy needs evidence."
+        },
+        {
+          "skill_id": "problem_solving",
+          "level": "advanced",
+          "relevance": "important",
+          "why": "Structuring ambiguous problems."
+        },
+        {
+          "skill_id": "economics",
+          "level": "intermediate",
+          "relevance": "important",
+          "why": "Industry economics and competition."
+        },
+        {
+          "skill_id": "communication",
+          "level": "intermediate",
+          "relevance": "important",
+          "why": "Recommendations to leadership."
+        }
+      ]
+    },
+    "design": {
+      "label": "Design",
+      "status": "defined",
+      "skills": [
+        {
+          "skill_id": "design_fundamentals",
+          "level": "advanced",
+          "relevance": "core",
+          "why": "The central subject of the path."
+        },
+        {
+          "skill_id": "user_research",
+          "level": "intermediate",
+          "relevance": "core",
+          "why": "Design starts from users."
+        },
+        {
+          "skill_id": "product_thinking",
+          "level": "intermediate",
+          "relevance": "important",
+          "why": "Design decisions serve product goals."
+        },
+        {
+          "skill_id": "communication",
+          "level": "intermediate",
+          "relevance": "important",
+          "why": "Presenting and defending design choices."
+        },
+        {
+          "skill_id": "web_development",
+          "level": "foundation",
+          "relevance": "useful",
+          "why": "Prototyping in code helps product designers."
+        }
+      ]
+    },
+    "public_policy": {
+      "label": "Public Policy",
+      "status": "defined",
+      "skills": [
+        {
+          "skill_id": "public_policy",
+          "level": "intermediate",
+          "relevance": "core",
+          "why": "The central subject of the path."
+        },
+        {
+          "skill_id": "economics",
+          "level": "intermediate",
+          "relevance": "core",
+          "why": "Policy is analysed through economic effects."
+        },
+        {
+          "skill_id": "statistics",
+          "level": "intermediate",
+          "relevance": "important",
+          "why": "Evaluating programmes with data."
+        },
+        {
+          "skill_id": "communication",
+          "level": "advanced",
+          "relevance": "important",
+          "why": "Policy briefs and stakeholder work."
+        },
+        {
+          "skill_id": "research_methods",
+          "level": "intermediate",
+          "relevance": "important",
+          "why": "Reading and producing evidence."
+        }
+      ]
+    }
+  }
+}

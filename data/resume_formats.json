@@ -1,0 +1,162 @@
+{
+  "_meta": {
+    "version": "2026.11.1",
+    "description": "Career-specific resume layouts. Section order and limits are LearnMate guidance for a one-page student resume, not an institute template.",
+    "sections": {
+      "education": "Education",
+      "academic_achievement": "Academic Achievements",
+      "technical_skill": "Technical Skills",
+      "project": "Projects",
+      "internship": "Internships and Experience",
+      "position_of_responsibility": "Positions of Responsibility",
+      "certification": "Certifications",
+      "competition": "Competitions",
+      "extracurricular": "Extracurricular Activities"
+    }
+  },
+  "formats": [
+    {
+      "id": "software",
+      "label": "Software and technology",
+      "order": [
+        "education",
+        "technical_skill",
+        "internship",
+        "project",
+        "competition",
+        "academic_achievement",
+        "position_of_responsibility",
+        "certification",
+        "extracurricular"
+      ],
+      "required": [
+        "education",
+        "technical_skill",
+        "project"
+      ],
+      "recommended": [
+        "internship",
+        "competition"
+      ],
+      "max_bullets": 3,
+      "max_projects": 3,
+      "tips": [
+        "Lead with projects and internships that use the skills in the job description.",
+        "Link each project to a repository or demo."
+      ]
+    },
+    {
+      "id": "management",
+      "label": "Management and business",
+      "order": [
+        "education",
+        "internship",
+        "position_of_responsibility",
+        "academic_achievement",
+        "project",
+        "competition",
+        "extracurricular",
+        "technical_skill",
+        "certification"
+      ],
+      "required": [
+        "education",
+        "position_of_responsibility"
+      ],
+      "recommended": [
+        "internship",
+        "competition",
+        "project"
+      ],
+      "max_bullets": 3,
+      "max_projects": 2,
+      "tips": [
+        "Show leadership and outcomes you can explain in an interview.",
+        "Case competitions and club roles matter here."
+      ]
+    },
+    {
+      "id": "research",
+      "label": "Research and higher studies",
+      "order": [
+        "education",
+        "academic_achievement",
+        "project",
+        "internship",
+        "competition",
+        "technical_skill",
+        "certification",
+        "position_of_responsibility",
+        "extracurricular"
+      ],
+      "required": [
+        "education",
+        "project"
+      ],
+      "recommended": [
+        "academic_achievement",
+        "internship"
+      ],
+      "max_bullets": 4,
+      "max_projects": 4,
+      "tips": [
+        "Name your supervisor for research projects (with their permission).",
+        "Describe the question, method and what you found."
+      ]
+    },
+    {
+      "id": "design",
+      "label": "Design",
+      "order": [
+        "education",
+        "project",
+        "internship",
+        "competition",
+        "technical_skill",
+        "position_of_responsibility",
+        "extracurricular",
+        "academic_achievement",
+        "certification"
+      ],
+      "required": [
+        "education",
+        "project"
+      ],
+      "recommended": [
+        "internship"
+      ],
+      "max_bullets": 3,
+      "max_projects": 4,
+      "tips": [
+        "Link a portfolio; describe the problem, your process and what you tested."
+      ]
+    },
+    {
+      "id": "general",
+      "label": "General / government and policy",
+      "order": [
+        "education",
+        "academic_achievement",
+        "position_of_responsibility",
+        "internship",
+        "project",
+        "competition",
+        "extracurricular",
+        "certification",
+        "technical_skill"
+      ],
+      "required": [
+        "education"
+      ],
+      "recommended": [
+        "academic_achievement",
+        "position_of_responsibility"
+      ],
+      "max_bullets": 3,
+      "max_projects": 2,
+      "tips": [
+        "Follow the exact format the application form asks for, if it specifies one."
+      ]
+    }
+  ]
+}

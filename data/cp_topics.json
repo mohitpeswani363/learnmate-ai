@@ -1,0 +1,586 @@
+{
+  "_meta": {
+    "version": "2026.11.1",
+    "description": "Competitive programming topics used for contest matching. LearnMate guidance; 'level' is 1 (first contests) to 4 (advanced).",
+    "levels": {
+      "1": "first contests",
+      "2": "beginner rounds",
+      "3": "intermediate rounds",
+      "4": "advanced rounds"
+    },
+    "links_note": "Links point to public problem sets; they were not re-checked in this offline build."
+  },
+  "topics": [
+    {
+      "id": "implementation",
+      "name": "Implementation and simulation",
+      "skill_id": "programming",
+      "level": 1,
+      "prerequisites": [],
+      "study_topic": "control_flow",
+      "warmups": [
+        {
+          "title": "Introductory Problems",
+          "where": "CSES Problem Set",
+          "url": "https://cses.fi/problemset/"
+        },
+        {
+          "title": "Problems tagged implementation, rated 800-1000",
+          "where": "Codeforces problemset",
+          "url": "https://codeforces.com/problemset?tags=implementation"
+        }
+      ],
+      "group": "data_structures_algorithms"
+    },
+    {
+      "id": "io_and_complexity",
+      "name": "Input/output and time limits",
+      "skill_id": "algorithms",
+      "level": 1,
+      "prerequisites": [
+        "implementation"
+      ],
+      "study_topic": "complexity_analysis",
+      "warmups": [
+        {
+          "title": "Weird Algorithm, Missing Number, Repetitions",
+          "where": "CSES Introductory Problems",
+          "url": "https://cses.fi/problemset/"
+        }
+      ],
+      "group": "data_structures_algorithms"
+    },
+    {
+      "id": "arrays_and_strings_basics",
+      "name": "Arrays and basic strings",
+      "skill_id": "data_structures",
+      "level": 1,
+      "prerequisites": [
+        "implementation"
+      ],
+      "study_topic": "arrays_and_linked_lists",
+      "warmups": [
+        {
+          "title": "Problems tagged strings, rated 800-1000",
+          "where": "Codeforces problemset",
+          "url": "https://codeforces.com/problemset?tags=strings"
+        }
+      ],
+      "group": "data_structures_algorithms"
+    },
+    {
+      "id": "math_basics",
+      "name": "Basic maths (parity, divisibility, GCD)",
+      "skill_id": "mathematics",
+      "level": 1,
+      "prerequisites": [
+        "implementation"
+      ],
+      "study_topic": null,
+      "warmups": [
+        {
+          "title": "Problems tagged math, rated 800-1000",
+          "where": "Codeforces problemset",
+          "url": "https://codeforces.com/problemset?tags=math"
+        }
+      ],
+      "group": "data_structures_algorithms"
+    },
+    {
+      "id": "sorting",
+      "name": "Sorting",
+      "skill_id": "algorithms",
+      "level": 2,
+      "prerequisites": [
+        "arrays_and_strings_basics"
+      ],
+      "study_topic": "sorting",
+      "warmups": [
+        {
+          "title": "Sorting and Searching (first 5 problems)",
+          "where": "CSES Problem Set",
+          "url": "https://cses.fi/problemset/"
+        },
+        {
+          "title": "Problems tagged sortings, rated 800-1200",
+          "where": "Codeforces problemset",
+          "url": "https://codeforces.com/problemset?tags=sortings"
+        }
+      ],
+      "group": "data_structures_algorithms"
+    },
+    {
+      "id": "greedy",
+      "name": "Greedy",
+      "skill_id": "algorithms",
+      "level": 2,
+      "prerequisites": [
+        "sorting"
+      ],
+      "study_topic": "greedy",
+      "warmups": [
+        {
+          "title": "Problems tagged greedy, rated 800-1200",
+          "where": "Codeforces problemset",
+          "url": "https://codeforces.com/problemset?tags=greedy"
+        }
+      ],
+      "group": "data_structures_algorithms"
+    },
+    {
+      "id": "prefix_sums",
+      "name": "Prefix sums",
+      "skill_id": "algorithms",
+      "level": 2,
+      "prerequisites": [
+        "arrays_and_strings_basics"
+      ],
+      "study_topic": null,
+      "warmups": [
+        {
+          "title": "Static Range Sum Queries",
+          "where": "CSES Range Queries",
+          "url": "https://cses.fi/problemset/"
+        }
+      ],
+      "group": "data_structures_algorithms"
+    },
+    {
+      "id": "two_pointers",
+      "name": "Two pointers and sliding window",
+      "skill_id": "algorithms",
+      "level": 2,
+      "prerequisites": [
+        "sorting"
+      ],
+      "study_topic": null,
+      "warmups": [
+        {
+          "title": "Problems tagged two pointers, rated 1000-1300",
+          "where": "Codeforces problemset",
+          "url": "https://codeforces.com/problemset?tags=two%20pointers"
+        }
+      ],
+      "group": "data_structures_algorithms"
+    },
+    {
+      "id": "hashing",
+      "name": "Hash maps and sets",
+      "skill_id": "data_structures",
+      "level": 2,
+      "prerequisites": [
+        "arrays_and_strings_basics"
+      ],
+      "study_topic": "hashing",
+      "warmups": [
+        {
+          "title": "Distinct Numbers, Sum of Two Values",
+          "where": "CSES Sorting and Searching",
+          "url": "https://cses.fi/problemset/"
+        }
+      ],
+      "group": "data_structures_algorithms"
+    },
+    {
+      "id": "stacks_and_queues",
+      "name": "Stacks and queues",
+      "skill_id": "data_structures",
+      "level": 2,
+      "prerequisites": [
+        "arrays_and_strings_basics"
+      ],
+      "study_topic": "stacks_and_queues",
+      "warmups": [
+        {
+          "title": "Nearest Smaller Values",
+          "where": "CSES Sorting and Searching",
+          "url": "https://cses.fi/problemset/"
+        }
+      ],
+      "group": "data_structures_algorithms"
+    },
+    {
+      "id": "binary_search",
+      "name": "Binary search (including on the answer)",
+      "skill_id": "algorithms",
+      "level": 2,
+      "prerequisites": [
+        "sorting"
+      ],
+      "study_topic": "binary_search",
+      "warmups": [
+        {
+          "title": "Factory Machines",
+          "where": "CSES Sorting and Searching",
+          "url": "https://cses.fi/problemset/"
+        },
+        {
+          "title": "Problems tagged binary search, rated 1000-1400",
+          "where": "Codeforces problemset",
+          "url": "https://codeforces.com/problemset?tags=binary%20search"
+        }
+      ],
+      "group": "data_structures_algorithms"
+    },
+    {
+      "id": "recursion_backtracking",
+      "name": "Recursion and backtracking",
+      "skill_id": "programming",
+      "level": 2,
+      "prerequisites": [
+        "implementation"
+      ],
+      "study_topic": "recursion",
+      "warmups": [
+        {
+          "title": "Creating Strings, Apple Division",
+          "where": "CSES Introductory Problems",
+          "url": "https://cses.fi/problemset/"
+        }
+      ],
+      "group": "data_structures_algorithms"
+    },
+    {
+      "id": "bit_manipulation",
+      "name": "Bit manipulation",
+      "skill_id": "programming",
+      "level": 2,
+      "prerequisites": [
+        "math_basics"
+      ],
+      "study_topic": null,
+      "warmups": [
+        {
+          "title": "Problems tagged bitmasks, rated 1000-1400",
+          "where": "Codeforces problemset",
+          "url": "https://codeforces.com/problemset?tags=bitmasks"
+        }
+      ],
+      "group": "data_structures_algorithms"
+    },
+    {
+      "id": "number_theory",
+      "name": "Number theory (primes, modular arithmetic)",
+      "skill_id": "mathematics",
+      "level": 3,
+      "prerequisites": [
+        "math_basics"
+      ],
+      "study_topic": null,
+      "warmups": [
+        {
+          "title": "Mathematics section",
+          "where": "CSES Problem Set",
+          "url": "https://cses.fi/problemset/"
+        },
+        {
+          "title": "Problems tagged number theory, rated 1200-1600",
+          "where": "Codeforces problemset",
+          "url": "https://codeforces.com/problemset?tags=number%20theory"
+        }
+      ],
+      "group": "data_structures_algorithms"
+    },
+    {
+      "id": "combinatorics",
+      "name": "Combinatorics",
+      "skill_id": "mathematics",
+      "level": 3,
+      "prerequisites": [
+        "number_theory"
+      ],
+      "study_topic": null,
+      "warmups": [
+        {
+          "title": "Problems tagged combinatorics, rated 1300-1700",
+          "where": "Codeforces problemset",
+          "url": "https://codeforces.com/problemset?tags=combinatorics"
+        }
+      ],
+      "group": "data_structures_algorithms"
+    },
+    {
+      "id": "heaps",
+      "name": "Heaps and priority queues",
+      "skill_id": "data_structures",
+      "level": 3,
+      "prerequisites": [
+        "sorting"
+      ],
+      "study_topic": "heaps",
+      "warmups": [
+        {
+          "title": "Problems tagged data structures, rated 1200-1500",
+          "where": "Codeforces problemset",
+          "url": "https://codeforces.com/problemset?tags=data%20structures"
+        }
+      ],
+      "group": "data_structures_algorithms"
+    },
+    {
+      "id": "trees",
+      "name": "Trees and tree traversal",
+      "skill_id": "data_structures",
+      "level": 3,
+      "prerequisites": [
+        "recursion_backtracking"
+      ],
+      "study_topic": "trees",
+      "warmups": [
+        {
+          "title": "Tree Algorithms (first 4 problems)",
+          "where": "CSES Problem Set",
+          "url": "https://cses.fi/problemset/"
+        },
+        {
+          "title": "Problems tagged trees, rated 1200-1600",
+          "where": "Codeforces problemset",
+          "url": "https://codeforces.com/problemset?tags=trees"
+        }
+      ],
+      "group": "data_structures_algorithms"
+    },
+    {
+      "id": "graph_traversal",
+      "name": "Graph traversal (BFS/DFS)",
+      "skill_id": "algorithms",
+      "level": 3,
+      "prerequisites": [
+        "stacks_and_queues",
+        "recursion_backtracking"
+      ],
+      "study_topic": "graph_algorithms",
+      "warmups": [
+        {
+          "title": "Counting Rooms, Labyrinth, Building Roads",
+          "where": "CSES Graph Algorithms",
+          "url": "https://cses.fi/problemset/"
+        }
+      ],
+      "group": "data_structures_algorithms"
+    },
+    {
+      "id": "dynamic_programming",
+      "name": "Dynamic programming",
+      "skill_id": "algorithms",
+      "level": 3,
+      "prerequisites": [
+        "recursion_backtracking"
+      ],
+      "study_topic": "dynamic_programming",
+      "warmups": [
+        {
+          "title": "Dice Combinations, Minimizing Coins, Grid Paths",
+          "where": "CSES Dynamic Programming",
+          "url": "https://cses.fi/problemset/"
+        },
+        {
+          "title": "Problems tagged dp, rated 1200-1600",
+          "where": "Codeforces problemset",
+          "url": "https://codeforces.com/problemset?tags=dp"
+        }
+      ],
+      "group": "data_structures_algorithms"
+    },
+    {
+      "id": "shortest_paths",
+      "name": "Shortest paths",
+      "skill_id": "algorithms",
+      "level": 3,
+      "prerequisites": [
+        "graph_traversal",
+        "heaps"
+      ],
+      "study_topic": "shortest_paths",
+      "warmups": [
+        {
+          "title": "Shortest Routes I and II",
+          "where": "CSES Graph Algorithms",
+          "url": "https://cses.fi/problemset/"
+        }
+      ],
+      "group": "data_structures_algorithms"
+    },
+    {
+      "id": "dsu",
+      "name": "Disjoint set union",
+      "skill_id": "data_structures",
+      "level": 3,
+      "prerequisites": [
+        "graph_traversal"
+      ],
+      "study_topic": null,
+      "warmups": [
+        {
+          "title": "Road Reparation, Road Construction",
+          "where": "CSES Graph Algorithms",
+          "url": "https://cses.fi/problemset/"
+        },
+        {
+          "title": "Problems tagged dsu, rated 1400-1800",
+          "where": "Codeforces problemset",
+          "url": "https://codeforces.com/problemset?tags=dsu"
+        }
+      ],
+      "group": "data_structures_algorithms"
+    },
+    {
+      "id": "string_algorithms",
+      "name": "String algorithms (hashing, KMP, Z)",
+      "skill_id": "algorithms",
+      "level": 4,
+      "prerequisites": [
+        "hashing",
+        "arrays_and_strings_basics"
+      ],
+      "study_topic": null,
+      "warmups": [
+        {
+          "title": "String Algorithms section",
+          "where": "CSES Problem Set",
+          "url": "https://cses.fi/problemset/"
+        },
+        {
+          "title": "Problems tagged string suffix structures",
+          "where": "Codeforces problemset",
+          "url": "https://codeforces.com/problemset?tags=string%20suffix%20structures"
+        }
+      ],
+      "group": "data_structures_algorithms"
+    },
+    {
+      "id": "segment_trees",
+      "name": "Segment trees and Fenwick trees",
+      "skill_id": "data_structures",
+      "level": 4,
+      "prerequisites": [
+        "prefix_sums",
+        "trees"
+      ],
+      "study_topic": "balanced_trees",
+      "warmups": [
+        {
+          "title": "Range Queries section",
+          "where": "CSES Problem Set",
+          "url": "https://cses.fi/problemset/"
+        },
+        {
+          "title": "Problems tagged data structures, rated 1700-2000",
+          "where": "Codeforces problemset",
+          "url": "https://codeforces.com/problemset?tags=data%20structures"
+        }
+      ],
+      "group": "data_structures_algorithms"
+    },
+    {
+      "id": "advanced_dp",
+      "name": "Advanced DP (bitmask, trees, digits)",
+      "skill_id": "algorithms",
+      "level": 4,
+      "prerequisites": [
+        "dynamic_programming",
+        "bit_manipulation",
+        "trees"
+      ],
+      "study_topic": null,
+      "warmups": [
+        {
+          "title": "Advanced Techniques section",
+          "where": "CSES Problem Set",
+          "url": "https://cses.fi/problemset/"
+        },
+        {
+          "title": "Problems tagged dp, rated 1800-2100",
+          "where": "Codeforces problemset",
+          "url": "https://codeforces.com/problemset?tags=dp"
+        }
+      ],
+      "group": "data_structures_algorithms"
+    },
+    {
+      "id": "advanced_graphs",
+      "name": "Advanced graphs (SCC, flows, LCA)",
+      "skill_id": "algorithms",
+      "level": 4,
+      "prerequisites": [
+        "shortest_paths",
+        "dsu"
+      ],
+      "study_topic": null,
+      "warmups": [
+        {
+          "title": "Graph Algorithms (second half)",
+          "where": "CSES Problem Set",
+          "url": "https://cses.fi/problemset/"
+        },
+        {
+          "title": "Problems tagged graphs, rated 1800-2100",
+          "where": "Codeforces problemset",
+          "url": "https://codeforces.com/problemset?tags=graphs"
+        }
+      ],
+      "group": "data_structures_algorithms"
+    },
+    {
+      "id": "geometry",
+      "name": "Computational geometry",
+      "skill_id": "mathematics",
+      "level": 4,
+      "prerequisites": [
+        "math_basics"
+      ],
+      "study_topic": null,
+      "warmups": [
+        {
+          "title": "Geometry section",
+          "where": "CSES Problem Set",
+          "url": "https://cses.fi/problemset/"
+        },
+        {
+          "title": "Problems tagged geometry",
+          "where": "Codeforces problemset",
+          "url": "https://codeforces.com/problemset?tags=geometry"
+        }
+      ],
+      "group": "data_structures_algorithms"
+    },
+    {
+      "id": "game_theory",
+      "name": "Game theory",
+      "skill_id": "mathematics",
+      "level": 4,
+      "prerequisites": [
+        "dynamic_programming",
+        "number_theory"
+      ],
+      "study_topic": null,
+      "warmups": [
+        {
+          "title": "Problems tagged games",
+          "where": "Codeforces problemset",
+          "url": "https://codeforces.com/problemset?tags=games"
+        }
+      ],
+      "group": "data_structures_algorithms"
+    },
+    {
+      "id": "interview_patterns",
+      "name": "Interview-style problems",
+      "skill_id": "problem_solving",
+      "level": 2,
+      "prerequisites": [
+        "hashing",
+        "two_pointers"
+      ],
+      "study_topic": "problem_patterns",
+      "warmups": [
+        {
+          "title": "Problem set filtered by Easy and Medium difficulty",
+          "where": "LeetCode",
+          "url": "https://leetcode.com/problemset/"
+        }
+      ],
+      "group": "data_structures_algorithms"
+    }
+  ]
+}

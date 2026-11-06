@@ -1,0 +1,439 @@
+{
+  "_meta": {
+    "programme": "B.Tech Computer Science and Engineering",
+    "institute": "Indian Institute of Technology Patna",
+    "curriculum": "Revised (NEP-2020) B.Tech CSE curriculum as published on academics.iitp.ac.in",
+    "applicable_batch": null,
+    "applicable_batch_note": "The source page does not state which admission batch this revised curriculum applies to. Confirm with the Academic Section before relying on it for a specific batch.",
+    "schema_version": 1,
+    "field_conventions": {
+      "credits": "Copied exactly from the source course table (L-T-P-C). credits_verified is true only when the value was read directly from the official source.",
+      "prerequisites": "Only prerequisites stated in the official source are recorded. prerequisites_status = 'not_stated_in_source' means the source has no prerequisite field; it does NOT mean the course has no prerequisites.",
+      "category": "Derived by LearnMate: 'core' = listed as a named, non-elective course in the official semester table. Not an official IITP label.",
+      "description / learning_objectives": "LearnMate paraphrase of the official syllabus objectives and topics, not verbatim text.",
+      "skills_covered": "LearnMate-derived mapping from syllabus topics to skills.json ids. Not an official IITP statement."
+    }
+  },
+  "courses": [
+    {
+      "code": "CS1101",
+      "title": "Foundations of Programming",
+      "department": "Computer Science and Engineering",
+      "credits": 4.5,
+      "ltp": "3-0-3",
+      "semester": 1,
+      "category": "core",
+      "prerequisites": [],
+      "prerequisites_status": "not_stated_in_source",
+      "description": null,
+      "learning_objectives": [],
+      "skills_covered": [
+        "programming",
+        "problem_solving"
+      ],
+      "provenance": {
+        "source_id": "SRC-CSE-CURRICULUM",
+        "source_url": "https://academics.iitp.ac.in/revised_syllabus/B.TECH-CSE/sem-1/CSE.html",
+        "last_verified": "2026-11-06",
+        "verification_status": "partially_verified",
+        "credits_verified": true,
+        "notes": [
+          "Code, title, L-T-P and credits verified from the Semester 1 table.",
+          "Detailed syllabus for this course could not be reliably extracted, so description and objectives are left empty rather than guessed.",
+          "Skill mapping is based on the course title only."
+        ]
+      }
+    },
+    {
+      "code": "MA1101",
+      "title": "Calculus and Linear Algebra",
+      "department": "Mathematics",
+      "credits": 4.0,
+      "ltp": "3-1-0",
+      "semester": 1,
+      "category": "core",
+      "prerequisites": [],
+      "prerequisites_status": "not_stated_in_source",
+      "description": null,
+      "learning_objectives": [],
+      "skills_covered": [
+        "mathematics",
+        "linear_algebra"
+      ],
+      "provenance": {
+        "source_id": "SRC-CSE-CURRICULUM",
+        "source_url": "https://academics.iitp.ac.in/revised_syllabus/B.TECH-CSE/sem-1/CSE.html",
+        "last_verified": "2026-11-06",
+        "verification_status": "partially_verified",
+        "credits_verified": true,
+        "notes": [
+          "Code, title, L-T-P and credits verified from the Semester 1 table.",
+          "Detailed syllabus not reliably extracted; description and objectives left empty.",
+          "Department inferred from the MA course prefix."
+        ]
+      }
+    },
+    {
+      "code": "HS1101",
+      "title": "English for Professionals",
+      "department": "Humanities and Social Sciences",
+      "credits": 2.5,
+      "ltp": "2-0-1",
+      "semester": 1,
+      "category": "core",
+      "prerequisites": [],
+      "prerequisites_status": "not_stated_in_source",
+      "description": null,
+      "learning_objectives": [],
+      "skills_covered": [
+        "communication"
+      ],
+      "provenance": {
+        "source_id": "SRC-CSE-CURRICULUM",
+        "source_url": "https://academics.iitp.ac.in/revised_syllabus/B.TECH-CSE/sem-1/CSE.html",
+        "last_verified": "2026-11-06",
+        "verification_status": "partially_verified",
+        "credits_verified": true,
+        "notes": [
+          "Code, title, L-T-P and credits verified from the Semester 1 table.",
+          "The source shows an 'English for Professionals' syllabus block under the IK1201 entry, so the mapping of syllabus text to this course is ambiguous. Description left empty.",
+          "Department inferred from the HS course prefix."
+        ]
+      }
+    },
+    {
+      "code": "CS1201",
+      "title": "Data Structure",
+      "department": "Computer Science and Engineering",
+      "credits": 4.5,
+      "ltp": "3-0-3",
+      "semester": 2,
+      "category": "core",
+      "prerequisites": [],
+      "prerequisites_status": "not_stated_in_source",
+      "description": "Introduces data structure principles and their implementation: asymptotic analysis, abstract data types, linear structures (stacks, queues, linked lists), recursion, trees and traversals, searching and sorting, graphs (traversal, MST, shortest paths) and balanced trees, with a weekly 3-hour lab.",
+      "learning_objectives": [
+        "Understand the principles of data structures",
+        "Implement basic data structures",
+        "Apply data structures to computational problems",
+        "Design efficient algorithms using appropriate structures"
+      ],
+      "skills_covered": [
+        "data_structures",
+        "programming",
+        "algorithms",
+        "problem_solving"
+      ],
+      "provenance": {
+        "source_id": "SRC-CSE-CURRICULUM",
+        "source_url": "https://academics.iitp.ac.in/revised_syllabus/B.TECH-CSE/sem-1/CSE.html",
+        "last_verified": "2026-11-06",
+        "verification_status": "verified",
+        "credits_verified": true,
+        "notes": [
+          "Source inconsistency: the detailed syllabus block for this course is headed 'Foundations of Programming', but its topics clearly describe data structures. The course table title is used."
+        ]
+      }
+    },
+    {
+      "code": "MA1201",
+      "title": "Probability Theory and Ordinary Differential Equations",
+      "department": "Mathematics",
+      "credits": 4.0,
+      "ltp": "3-1-0",
+      "semester": 2,
+      "category": "core",
+      "prerequisites": [],
+      "prerequisites_status": "not_stated_in_source",
+      "description": "Random variables and standard distributions, expectation and variance, sampling, estimation and hypothesis testing, followed by first- and higher-order ordinary differential equations, systems of ODEs and power-series solutions.",
+      "learning_objectives": [
+        "Introduce the basic concepts of probability",
+        "Introduce basic statistics: sampling, estimation and hypothesis testing",
+        "Solve ordinary differential equations and systems of ODEs"
+      ],
+      "skills_covered": [
+        "mathematics",
+        "probability",
+        "statistics"
+      ],
+      "provenance": {
+        "source_id": "SRC-CSE-CURRICULUM",
+        "source_url": "https://academics.iitp.ac.in/revised_syllabus/B.TECH-CSE/sem-1/CSE.html",
+        "last_verified": "2026-11-06",
+        "verification_status": "verified",
+        "credits_verified": true,
+        "notes": [
+          "Source inconsistency: the detailed syllabus block is headed 'Calculus and Linear Algebra', but its content is probability, statistics and ODEs. The course table title is used.",
+          "Department inferred from the MA course prefix."
+        ]
+      }
+    },
+    {
+      "code": "CS2101",
+      "title": "Algorithm",
+      "department": "Computer Science and Engineering",
+      "credits": 4.5,
+      "ltp": "3-0-3",
+      "semester": 3,
+      "category": "core",
+      "prerequisites": [],
+      "prerequisites_status": "not_stated_in_source",
+      "description": "Complexity analysis and recurrences, sorting and searching, hashing, design paradigms (greedy, divide and conquer, dynamic programming, backtracking), graph algorithms, P/NP/NP-completeness, and randomized and approximation algorithms.",
+      "learning_objectives": [
+        "Analyse computational complexity",
+        "Apply algorithm design paradigms",
+        "Implement common sorting, searching and graph algorithms",
+        "Evaluate algorithm performance empirically"
+      ],
+      "skills_covered": [
+        "algorithms",
+        "data_structures",
+        "problem_solving",
+        "programming"
+      ],
+      "provenance": {
+        "source_id": "SRC-CSE-CURRICULUM",
+        "source_url": "https://academics.iitp.ac.in/revised_syllabus/B.TECH-CSE/sem-1/CSE.html",
+        "last_verified": "2026-11-06",
+        "verification_status": "verified",
+        "credits_verified": true,
+        "notes": []
+      }
+    },
+    {
+      "code": "CS2102",
+      "title": "Digital Logic and Computer Organization",
+      "department": "Computer Science and Engineering",
+      "credits": 4.5,
+      "ltp": "3-0-3",
+      "semester": 3,
+      "category": "core",
+      "prerequisites": [],
+      "prerequisites_status": "not_stated_in_source",
+      "description": "Number systems and codes, combinational and sequential circuits, finite state machines, basic computer organization, assembly programming, memory hierarchy and I/O (interrupts, DMA).",
+      "learning_objectives": [
+        "Understand number systems and data representation",
+        "Design combinational and sequential logic",
+        "Understand basic computer organization: processing, memory and I/O"
+      ],
+      "skills_covered": [
+        "computer_architecture"
+      ],
+      "provenance": {
+        "source_id": "SRC-CSE-CURRICULUM",
+        "source_url": "https://academics.iitp.ac.in/revised_syllabus/B.TECH-CSE/sem-1/CSE.html",
+        "last_verified": "2026-11-06",
+        "verification_status": "verified",
+        "credits_verified": true,
+        "notes": []
+      }
+    },
+    {
+      "code": "CS2104",
+      "title": "Discrete Mathematics",
+      "department": "Computer Science and Engineering",
+      "credits": 3.0,
+      "ltp": "3-0-0",
+      "semester": 3,
+      "category": "core",
+      "prerequisites": [],
+      "prerequisites_status": "not_stated_in_source",
+      "description": "Logic and proofs, sets, relations and functions, counting, recurrences, induction, modular arithmetic, graph theory and elementary probability, with applications to computer science.",
+      "learning_objectives": [
+        "Formalise complex problems mathematically",
+        "Construct valid proofs and arguments",
+        "Understand the mathematics underlying cryptography"
+      ],
+      "skills_covered": [
+        "mathematics",
+        "problem_solving"
+      ],
+      "provenance": {
+        "source_id": "SRC-CSE-CURRICULUM",
+        "source_url": "https://academics.iitp.ac.in/revised_syllabus/B.TECH-CSE/sem-1/CSE.html",
+        "last_verified": "2026-11-06",
+        "verification_status": "verified",
+        "credits_verified": true,
+        "notes": []
+      }
+    },
+    {
+      "code": "CS2201",
+      "title": "Formal Language and Automata Theory",
+      "department": "Computer Science and Engineering",
+      "credits": 3.0,
+      "ltp": "3-0-0",
+      "semester": 4,
+      "category": "core",
+      "prerequisites": [],
+      "prerequisites_status": "not_stated_in_source",
+      "description": "The Chomsky hierarchy, finite automata and regular languages, context-free and context-sensitive languages, Turing machines, undecidability and basic complexity classes.",
+      "learning_objectives": [
+        "Understand models of computation and formal languages",
+        "Reason about decidability using Turing machines",
+        "Understand basic computational complexity"
+      ],
+      "skills_covered": [
+        "theory_of_computation",
+        "mathematics"
+      ],
+      "provenance": {
+        "source_id": "SRC-CSE-CURRICULUM",
+        "source_url": "https://academics.iitp.ac.in/revised_syllabus/B.TECH-CSE/sem-1/CSE.html",
+        "last_verified": "2026-11-06",
+        "verification_status": "verified",
+        "credits_verified": true,
+        "notes": []
+      }
+    },
+    {
+      "code": "CS2202",
+      "title": "Database and Warehousing",
+      "department": "Computer Science and Engineering",
+      "credits": 4.0,
+      "ltp": "3-0-2",
+      "semester": 4,
+      "category": "core",
+      "prerequisites": [],
+      "prerequisites_status": "not_stated_in_source",
+      "description": "ER modelling and normalisation, SQL, database administration, data warehousing and ETL, data mining, and big-data and cloud warehousing.",
+      "learning_objectives": [
+        "Design and manage relational databases",
+        "Write efficient SQL queries",
+        "Understand ETL, data warehousing and data mining",
+        "Optimise database performance, integrity and security"
+      ],
+      "skills_covered": [
+        "databases",
+        "programming",
+        "data_processing"
+      ],
+      "provenance": {
+        "source_id": "SRC-CSE-CURRICULUM",
+        "source_url": "https://academics.iitp.ac.in/revised_syllabus/B.TECH-CSE/sem-1/CSE.html",
+        "last_verified": "2026-11-06",
+        "verification_status": "verified",
+        "credits_verified": true,
+        "notes": []
+      }
+    },
+    {
+      "code": "CS2204",
+      "title": "IT Workshop",
+      "department": "Computer Science and Engineering",
+      "credits": 3.0,
+      "ltp": "0-2-2",
+      "semester": 4,
+      "category": "core",
+      "prerequisites": [],
+      "prerequisites_status": "not_stated_in_source",
+      "description": "Unix/Linux shell scripting for automation and Android application development in Java/Kotlin, including UI design, data storage, networking and deployment.",
+      "learning_objectives": [
+        "Write basic and advanced shell scripts",
+        "Build Android applications in Java or Kotlin",
+        "Integrate scripts into application workflows"
+      ],
+      "skills_covered": [
+        "software_tools",
+        "programming"
+      ],
+      "provenance": {
+        "source_id": "SRC-CSE-CURRICULUM",
+        "source_url": "https://academics.iitp.ac.in/revised_syllabus/B.TECH-CSE/sem-1/CSE.html",
+        "last_verified": "2026-11-06",
+        "verification_status": "verified",
+        "credits_verified": true,
+        "notes": []
+      }
+    },
+    {
+      "code": "CS2206",
+      "title": "Computer Architecture",
+      "department": "Computer Science and Engineering",
+      "credits": 4.5,
+      "ltp": "3-0-3",
+      "semester": 4,
+      "category": "core",
+      "prerequisites": [],
+      "prerequisites_status": "not_stated_in_source",
+      "description": "RISC and CISC, MIPS single- and multi-cycle datapaths, hardwired and microprogrammed control, pipelining and hazards, superscalar and VLIW processors, cache memory and I/O subsystems.",
+      "learning_objectives": [
+        "Understand the structure and function of computer building blocks",
+        "Design processor functional units",
+        "Understand how instruction sets and memory hierarchy shape processor design"
+      ],
+      "skills_covered": [
+        "computer_architecture"
+      ],
+      "provenance": {
+        "source_id": "SRC-CSE-CURRICULUM",
+        "source_url": "https://academics.iitp.ac.in/revised_syllabus/B.TECH-CSE/sem-1/CSE.html",
+        "last_verified": "2026-11-06",
+        "verification_status": "verified",
+        "credits_verified": true,
+        "notes": [
+          "No CS2205 appeared in the extracted Semester 4 table (it lists CS2204 then CS2206). Code recorded as published."
+        ]
+      }
+    },
+    {
+      "code": "CS3101",
+      "title": "Operating System",
+      "department": "Computer Science and Engineering",
+      "credits": 4.5,
+      "ltp": "3-0-3",
+      "semester": 5,
+      "category": "core",
+      "prerequisites": [],
+      "prerequisites_status": "not_stated_in_source",
+      "description": "Process management and scheduling, threads, concurrency and deadlock, paging and virtual memory, file systems and disk scheduling.",
+      "learning_objectives": [
+        "Understand process and memory management",
+        "Understand file systems, concurrency and scheduling",
+        "Apply OS concepts to practical problems"
+      ],
+      "skills_covered": [
+        "operating_systems",
+        "programming"
+      ],
+      "provenance": {
+        "source_id": "SRC-CSE-CURRICULUM",
+        "source_url": "https://academics.iitp.ac.in/revised_syllabus/B.TECH-CSE/sem-1/CSE.html",
+        "last_verified": "2026-11-06",
+        "verification_status": "verified",
+        "credits_verified": true,
+        "notes": [
+          "The Semester 5 total row was not captured during verification."
+        ]
+      }
+    },
+    {
+      "code": "CS3102",
+      "title": "Computer Network",
+      "department": "Computer Science and Engineering",
+      "credits": 4.5,
+      "ltp": "3-0-3",
+      "semester": 5,
+      "category": "core",
+      "prerequisites": [],
+      "prerequisites_status": "not_stated_in_source",
+      "description": "Layered network architecture covering the application, transport, network, link and physical layers, plus software-defined networking (SDN) and network function virtualisation (NFV).",
+      "learning_objectives": [
+        "Understand networking principles, architectures and protocols",
+        "Design and manage networks and their services",
+        "Troubleshoot network issues and analyse performance"
+      ],
+      "skills_covered": [
+        "computer_networks"
+      ],
+      "provenance": {
+        "source_id": "SRC-CSE-CURRICULUM",
+        "source_url": "https://academics.iitp.ac.in/revised_syllabus/B.TECH-CSE/sem-1/CSE.html",
+        "last_verified": "2026-11-06",
+        "verification_status": "verified",
+        "credits_verified": true,
+        "notes": []
+      }
+    }
+  ]
+}

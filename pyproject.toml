@@ -1,0 +1,9 @@
+[project]
+name = "learnmate-ai"
+version = "0.1.0"
+description = "IIT Patna Personalised Academic and Career Growth Buddy"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

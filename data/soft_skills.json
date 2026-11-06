@@ -1,0 +1,1000 @@
+{
+  "_meta": {
+    "version": "2026.11.1",
+    "description": "LearnMate soft-skill development guidance: self-assessment rubric, objectives, practice tasks, challenges and resources.",
+    "evidence_policy": "Soft skills are never marked as objectively verified. LearnMate shows your self-rating, practice you logged and feedback you reported, each labelled as self-declared.",
+    "rating_scale": {
+      "1": "Starting",
+      "2": "Building",
+      "3": "Capable",
+      "4": "Confident"
+    },
+    "resource_verification": "Links to well-known free resources were not re-checked in this offline build."
+  },
+  "skills": [
+    {
+      "id": "communication",
+      "name": "Communication",
+      "description": "Getting a point across clearly in conversation, messages and meetings.",
+      "rubric": [
+        "I often struggle to explain my ideas clearly.",
+        "I can explain familiar topics but lose people on complex ones.",
+        "I explain most topics clearly and check understanding.",
+        "I adapt my explanation to any audience and handle questions well."
+      ],
+      "objectives": {
+        "1": "Explain one familiar topic clearly to a classmate each week.",
+        "2": "Explain a complex topic so a non-expert can repeat it back.",
+        "3": "Lead a discussion and summarise the outcome for the group.",
+        "4": "Mentor juniors and run sessions that others rate as clear."
+      },
+      "tasks": [
+        {
+          "id": "com-teachback",
+          "title": "Teach-back",
+          "minutes": 20,
+          "levels": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "how": "Explain one concept from this week's course to a friend in 3 minutes; ask them to repeat it back."
+        },
+        {
+          "id": "com-summary",
+          "title": "Three-line summary",
+          "minutes": 10,
+          "levels": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "how": "After a lecture, write the main point in three lines without notes."
+        },
+        {
+          "id": "com-meeting",
+          "title": "Meeting summary",
+          "minutes": 15,
+          "levels": [
+            2,
+            3,
+            4
+          ],
+          "how": "After a group meeting, send a short summary with decisions and owners."
+        }
+      ],
+      "challenges": [
+        {
+          "id": "com-c1",
+          "title": "Explain to a non-CS friend",
+          "how": "Explain what your current project does to someone outside CSE; note what confused them.",
+          "evidence": "Their one-line description of your project."
+        },
+        {
+          "id": "com-c2",
+          "title": "Run a study session",
+          "how": "Run a 30-minute doubt session for juniors.",
+          "evidence": "Questions you could and could not answer."
+        }
+      ],
+      "resources": [
+        {
+          "title": "Purdue Online Writing Lab",
+          "provider": "Purdue University",
+          "url": "https://owl.purdue.edu/",
+          "verification": "known_open_resource",
+          "note": ""
+        },
+        {
+          "title": "English for Professionals (HS1101) material",
+          "provider": "IIT Patna course",
+          "url": null,
+          "verification": "offline_practice",
+          "note": "Revisit your HS1101 notes."
+        }
+      ],
+      "reflection_prompts": [
+        "Where did the listener get confused?",
+        "What would you explain differently next time?"
+      ],
+      "taxonomy_skill": "communication"
+    },
+    {
+      "id": "spoken_english",
+      "name": "Spoken English",
+      "description": "Speaking English fluently and confidently in academic and professional settings.",
+      "rubric": [
+        "I hesitate a lot and avoid speaking in English.",
+        "I can speak on familiar topics with pauses.",
+        "I speak fluently in most situations with occasional errors.",
+        "I speak confidently in interviews and formal settings."
+      ],
+      "objectives": {
+        "1": "Speak for one minute on a familiar topic without stopping.",
+        "2": "Hold a 10-minute conversation on a technical topic.",
+        "3": "Answer unexpected interview questions fluently.",
+        "4": "Speak formally to a large audience without notes."
+      },
+      "tasks": [
+        {
+          "id": "se-record",
+          "title": "Record and replay",
+          "minutes": 15,
+          "levels": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "how": "Record yourself speaking for 2 minutes on a topic; replay and note filler words and errors."
+        },
+        {
+          "id": "se-shadow",
+          "title": "Shadowing",
+          "minutes": 15,
+          "levels": [
+            1,
+            2
+          ],
+          "how": "Repeat sentences from a clear English talk immediately after the speaker."
+        },
+        {
+          "id": "se-convo",
+          "title": "Conversation partner",
+          "minutes": 30,
+          "levels": [
+            2,
+            3,
+            4
+          ],
+          "how": "A 20-minute English-only conversation with a friend on a technical topic."
+        }
+      ],
+      "challenges": [
+        {
+          "id": "se-c1",
+          "title": "English-only day",
+          "how": "Use only English in classes, labs and meetings for one day.",
+          "evidence": "Your notes on where you switched languages."
+        },
+        {
+          "id": "se-c2",
+          "title": "Explain a project aloud",
+          "how": "Record a 3-minute walkthrough of a project.",
+          "evidence": "The recording."
+        }
+      ],
+      "resources": [
+        {
+          "title": "TED Talks (with transcripts)",
+          "provider": "TED",
+          "url": "https://www.ted.com/talks",
+          "verification": "known_open_resource",
+          "note": ""
+        },
+        {
+          "title": "BBC Learning English",
+          "provider": "BBC",
+          "url": "https://www.bbc.co.uk/learningenglish/",
+          "verification": "known_open_resource",
+          "note": ""
+        }
+      ],
+      "reflection_prompts": [
+        "Which words or situations made you hesitate?",
+        "How many filler words this week compared with last?"
+      ],
+      "taxonomy_skill": null
+    },
+    {
+      "id": "public_speaking",
+      "name": "Public Speaking",
+      "description": "Speaking to a group with confidence and structure.",
+      "rubric": [
+        "I avoid speaking in front of groups.",
+        "I can speak to a small group if I prepare a lot.",
+        "I speak to a class with structure and some nerves.",
+        "I speak confidently to large audiences and handle questions."
+      ],
+      "objectives": {
+        "1": "Speak for 2 minutes to a small group.",
+        "2": "Give a prepared 5-minute talk to a class or club.",
+        "3": "Give a talk with live Q&A.",
+        "4": "Speak without slides or notes to a large audience."
+      },
+      "tasks": [
+        {
+          "id": "ps-impromptu",
+          "title": "Impromptu minute",
+          "minutes": 10,
+          "levels": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "how": "Pick a random topic and speak for 60 seconds; time yourself."
+        },
+        {
+          "id": "ps-rehearse",
+          "title": "Rehearse out loud",
+          "minutes": 20,
+          "levels": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "how": "Rehearse an upcoming talk aloud twice, standing up."
+        },
+        {
+          "id": "ps-club",
+          "title": "Club speaking slot",
+          "minutes": 30,
+          "levels": [
+            2,
+            3,
+            4
+          ],
+          "how": "Volunteer for a speaking slot at a club meeting."
+        }
+      ],
+      "challenges": [
+        {
+          "id": "ps-c1",
+          "title": "Volunteer to present",
+          "how": "Volunteer to present your group's work in class.",
+          "evidence": "Feedback from your instructor or group."
+        },
+        {
+          "id": "ps-c2",
+          "title": "Debate",
+          "how": "Take part in a debate or discussion competition.",
+          "evidence": "Result and judges' comments."
+        }
+      ],
+      "resources": [
+        {
+          "title": "Toastmasters International: resources",
+          "provider": "Toastmasters",
+          "url": "https://www.toastmasters.org/resources",
+          "verification": "known_open_resource",
+          "note": ""
+        }
+      ],
+      "reflection_prompts": [
+        "What did your body language do when you were nervous?",
+        "Which part of the talk landed best?"
+      ],
+      "taxonomy_skill": null
+    },
+    {
+      "id": "presentation_skills",
+      "name": "Presentation Skills",
+      "description": "Designing and delivering clear slide presentations.",
+      "rubric": [
+        "My slides are text-heavy and I read from them.",
+        "My slides are clear but my delivery is flat.",
+        "I present clearly with good slides and timing.",
+        "I tell a story with data and adapt to the audience."
+      ],
+      "objectives": {
+        "1": "Make a 5-slide deck with one idea per slide.",
+        "2": "Deliver a timed 7-minute presentation.",
+        "3": "Present a project with a clear story and handle questions.",
+        "4": "Pitch to judges or seniors and win their agreement."
+      },
+      "tasks": [
+        {
+          "id": "pr-one-idea",
+          "title": "One idea per slide",
+          "minutes": 20,
+          "levels": [
+            1,
+            2,
+            3
+          ],
+          "how": "Rewrite an old deck so each slide has one message as its title."
+        },
+        {
+          "id": "pr-timed",
+          "title": "Timed run-through",
+          "minutes": 20,
+          "levels": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "how": "Present a deck to a timer; cut until you are inside the limit."
+        },
+        {
+          "id": "pr-chart",
+          "title": "Chart makeover",
+          "minutes": 20,
+          "levels": [
+            2,
+            3,
+            4
+          ],
+          "how": "Redesign one chart so the takeaway is obvious in 5 seconds."
+        }
+      ],
+      "challenges": [
+        {
+          "id": "pr-c1",
+          "title": "Present a project",
+          "how": "Present a course or personal project to a group.",
+          "evidence": "Questions asked and feedback."
+        },
+        {
+          "id": "pr-c2",
+          "title": "Case or pitch presentation",
+          "how": "Present in a case or pitch competition.",
+          "evidence": "Judges' comments."
+        }
+      ],
+      "resources": [
+        {
+          "title": "Nielsen Norman Group articles",
+          "provider": "Nielsen Norman Group",
+          "url": "https://www.nngroup.com/articles/",
+          "verification": "known_open_resource",
+          "note": ""
+        }
+      ],
+      "reflection_prompts": [
+        "Which slide did the audience ask about most?",
+        "Where did you run over time?"
+      ],
+      "taxonomy_skill": null
+    },
+    {
+      "id": "leadership",
+      "name": "Leadership",
+      "description": "Guiding a group towards a goal, making decisions and supporting people.",
+      "rubric": [
+        "I prefer others to lead.",
+        "I lead small tasks when asked.",
+        "I lead projects and coordinate a team.",
+        "I lead teams through setbacks and develop others."
+      ],
+      "objectives": {
+        "1": "Take ownership of one task for a group.",
+        "2": "Coordinate a small group project from start to finish.",
+        "3": "Lead a club initiative with several people.",
+        "4": "Lead a large team or event and mentor successors."
+      },
+      "tasks": [
+        {
+          "id": "le-own",
+          "title": "Own a task",
+          "minutes": 20,
+          "levels": [
+            1,
+            2
+          ],
+          "how": "Volunteer to own one deliverable in a group and report progress."
+        },
+        {
+          "id": "le-plan",
+          "title": "Plan with the team",
+          "minutes": 30,
+          "levels": [
+            2,
+            3
+          ],
+          "how": "Run a 20-minute planning meeting: goals, tasks, owners, dates."
+        },
+        {
+          "id": "le-feedback",
+          "title": "Give feedback",
+          "minutes": 15,
+          "levels": [
+            3,
+            4
+          ],
+          "how": "Give one teammate specific, kind feedback this week."
+        }
+      ],
+      "challenges": [
+        {
+          "id": "le-c1",
+          "title": "Lead a club event",
+          "how": "Coordinate a club event.",
+          "evidence": "Event outcome and team feedback."
+        },
+        {
+          "id": "le-c2",
+          "title": "Recover a late project",
+          "how": "Help a group project that is behind get back on track.",
+          "evidence": "What changed and the result."
+        }
+      ],
+      "resources": [
+        {
+          "title": "MIT OpenCourseWare: leadership courses",
+          "provider": "MIT OpenCourseWare",
+          "url": "https://ocw.mit.edu/",
+          "verification": "known_open_resource",
+          "note": ""
+        }
+      ],
+      "reflection_prompts": [
+        "What decision was hardest this week, and why?",
+        "How did your team feel about how you led?"
+      ],
+      "taxonomy_skill": null
+    },
+    {
+      "id": "teamwork",
+      "name": "Teamwork",
+      "description": "Working well with others towards a shared goal.",
+      "rubric": [
+        "I find group work difficult.",
+        "I do my part but rarely coordinate.",
+        "I collaborate well and help resolve issues.",
+        "I make teams work better and resolve conflicts."
+      ],
+      "objectives": {
+        "1": "Deliver your part of a group task on time.",
+        "2": "Communicate progress and blockers proactively.",
+        "3": "Help a teammate who is stuck.",
+        "4": "Resolve a team conflict constructively."
+      },
+      "tasks": [
+        {
+          "id": "tw-standup",
+          "title": "Weekly check-in",
+          "minutes": 15,
+          "levels": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "how": "Share what you did, what is next and what blocks you with your group."
+        },
+        {
+          "id": "tw-review",
+          "title": "Peer review",
+          "minutes": 20,
+          "levels": [
+            2,
+            3,
+            4
+          ],
+          "how": "Review a teammate's work and give two specific suggestions."
+        },
+        {
+          "id": "tw-pair",
+          "title": "Pair work",
+          "minutes": 30,
+          "levels": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "how": "Pair-program or pair-study for 30 minutes."
+        }
+      ],
+      "challenges": [
+        {
+          "id": "tw-c1",
+          "title": "Hackathon team",
+          "how": "Join a hackathon with people you have not worked with.",
+          "evidence": "What you built and how you split work."
+        },
+        {
+          "id": "tw-c2",
+          "title": "Group project retro",
+          "how": "Run a short retrospective after a group assignment.",
+          "evidence": "Notes on what to keep and change."
+        }
+      ],
+      "resources": [
+        {
+          "title": "Atlassian Team Playbook",
+          "provider": "Atlassian",
+          "url": "https://www.atlassian.com/team-playbook",
+          "verification": "known_open_resource",
+          "note": ""
+        }
+      ],
+      "reflection_prompts": [
+        "When did the team work best together?",
+        "What could you have communicated earlier?"
+      ],
+      "taxonomy_skill": null
+    },
+    {
+      "id": "critical_thinking",
+      "name": "Critical Thinking",
+      "description": "Evaluating claims and evidence to reach sound conclusions.",
+      "rubric": [
+        "I usually accept information as given.",
+        "I question some claims but not systematically.",
+        "I check evidence and assumptions regularly.",
+        "I evaluate complex arguments and spot subtle flaws."
+      ],
+      "objectives": {
+        "1": "Find the main claim and evidence in an article.",
+        "2": "Identify assumptions in an argument.",
+        "3": "Compare two conflicting sources and judge which is stronger.",
+        "4": "Critique a research paper's method and conclusions."
+      },
+      "tasks": [
+        {
+          "id": "ct-claim",
+          "title": "Claim and evidence",
+          "minutes": 15,
+          "levels": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "how": "Pick a news or tech article; write the claim, the evidence and one missing piece."
+        },
+        {
+          "id": "ct-assume",
+          "title": "Assumption hunt",
+          "minutes": 15,
+          "levels": [
+            2,
+            3,
+            4
+          ],
+          "how": "List three assumptions behind a decision you or your group made."
+        },
+        {
+          "id": "ct-paper",
+          "title": "Paper critique",
+          "minutes": 40,
+          "levels": [
+            3,
+            4
+          ],
+          "how": "Read one paper and note one weakness in the method."
+        }
+      ],
+      "challenges": [
+        {
+          "id": "ct-c1",
+          "title": "Fact-check a viral claim",
+          "how": "Trace a viral claim to its original source.",
+          "evidence": "Your trace and verdict."
+        },
+        {
+          "id": "ct-c2",
+          "title": "Debate the other side",
+          "how": "Argue the opposite of your own view for 3 minutes.",
+          "evidence": "Notes on the strongest opposing point."
+        }
+      ],
+      "resources": [
+        {
+          "title": "Khan Academy: logic and reasoning content",
+          "provider": "Khan Academy",
+          "url": "https://www.khanacademy.org/",
+          "verification": "known_open_resource",
+          "note": ""
+        }
+      ],
+      "reflection_prompts": [
+        "What did you change your mind about this week?",
+        "Which source did you trust and why?"
+      ],
+      "taxonomy_skill": null
+    },
+    {
+      "id": "problem_solving",
+      "name": "Problem Solving",
+      "description": "Breaking down unfamiliar problems and working towards solutions.",
+      "rubric": [
+        "I get stuck quickly on unfamiliar problems.",
+        "I solve problems similar to ones I have seen.",
+        "I break down new problems and try several approaches.",
+        "I solve hard, open-ended problems and explain my reasoning."
+      ],
+      "objectives": {
+        "1": "Solve problems by writing down what is known and unknown.",
+        "2": "Try at least two approaches before looking at hints.",
+        "3": "Solve unfamiliar problems within a time limit.",
+        "4": "Teach others a general approach to a problem class."
+      },
+      "tasks": [
+        {
+          "id": "pb-write",
+          "title": "Write before code",
+          "minutes": 20,
+          "levels": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "how": "For each problem, write the approach in plain words before coding."
+        },
+        {
+          "id": "pb-two",
+          "title": "Two approaches",
+          "minutes": 30,
+          "levels": [
+            2,
+            3,
+            4
+          ],
+          "how": "Solve one problem two different ways and compare."
+        },
+        {
+          "id": "pb-reflect",
+          "title": "Error log",
+          "minutes": 10,
+          "levels": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "how": "Log each wrong attempt and the reason."
+        }
+      ],
+      "challenges": [
+        {
+          "id": "pb-c1",
+          "title": "Timed contest",
+          "how": "Take part in a timed contest.",
+          "evidence": "Problems solved and your error log."
+        },
+        {
+          "id": "pb-c2",
+          "title": "Open-ended puzzle",
+          "how": "Solve an estimation or design puzzle and explain your reasoning to a peer.",
+          "evidence": "Their feedback."
+        }
+      ],
+      "resources": [
+        {
+          "title": "CSES Problem Set",
+          "provider": "CSES",
+          "url": "https://cses.fi/problemset/",
+          "verification": "known_open_resource",
+          "note": ""
+        }
+      ],
+      "reflection_prompts": [
+        "Where did you get stuck, and what unblocked you?",
+        "Which approach would you try first next time?"
+      ],
+      "taxonomy_skill": "problem_solving"
+    },
+    {
+      "id": "time_management",
+      "name": "Time Management",
+      "description": "Planning and using time well across coursework, preparation and rest.",
+      "rubric": [
+        "I often miss deadlines or cram.",
+        "I meet deadlines but plan last minute.",
+        "I plan my week and mostly stick to it.",
+        "I balance many commitments and protect rest."
+      ],
+      "objectives": {
+        "1": "Write a weekly plan and check it daily.",
+        "2": "Finish assignments a day before the deadline.",
+        "3": "Keep a steady weekly routine through exam season.",
+        "4": "Balance coursework, preparation and a leadership role."
+      },
+      "tasks": [
+        {
+          "id": "tm-plan",
+          "title": "Sunday plan",
+          "minutes": 15,
+          "levels": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "how": "Plan the week: classes, deadlines, study blocks, rest."
+        },
+        {
+          "id": "tm-review",
+          "title": "Friday review",
+          "minutes": 10,
+          "levels": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "how": "Compare plan vs actual; note one change."
+        },
+        {
+          "id": "tm-focus",
+          "title": "Focus blocks",
+          "minutes": 50,
+          "levels": [
+            2,
+            3,
+            4
+          ],
+          "how": "Two 25-minute phone-free study blocks a day."
+        }
+      ],
+      "challenges": [
+        {
+          "id": "tm-c1",
+          "title": "Two-week streak",
+          "how": "Follow your weekly plan for two weeks.",
+          "evidence": "Plan vs actual record."
+        },
+        {
+          "id": "tm-c2",
+          "title": "Early submission",
+          "how": "Submit every assignment this month a day early.",
+          "evidence": "Submission times."
+        }
+      ],
+      "resources": [
+        {
+          "title": "Your LearnMate roadmap",
+          "provider": "LearnMate",
+          "url": null,
+          "verification": "offline_practice",
+          "note": "Mark tasks done or missed in LearnMate to see your consistency."
+        }
+      ],
+      "reflection_prompts": [
+        "What took longer than planned?",
+        "What will you drop or move next week?"
+      ],
+      "taxonomy_skill": null
+    },
+    {
+      "id": "professional_writing",
+      "name": "Professional Writing",
+      "description": "Writing clear emails, reports, documentation and resumes.",
+      "rubric": [
+        "My writing is often unclear or too long.",
+        "I write clearly but need many edits.",
+        "I write clear, well-structured documents.",
+        "I write concise, persuasive documents for any reader."
+      ],
+      "objectives": {
+        "1": "Write emails with a clear subject and ask.",
+        "2": "Write a one-page report with headings.",
+        "3": "Write project documentation others can follow.",
+        "4": "Write proposals or statements that persuade."
+      },
+      "tasks": [
+        {
+          "id": "pw-email",
+          "title": "Email makeover",
+          "minutes": 15,
+          "levels": [
+            1,
+            2,
+            3
+          ],
+          "how": "Rewrite one email so the request is in the first line."
+        },
+        {
+          "id": "pw-readme",
+          "title": "README",
+          "minutes": 30,
+          "levels": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "how": "Write or improve a README for one of your projects."
+        },
+        {
+          "id": "pw-edit",
+          "title": "Cut by a third",
+          "minutes": 20,
+          "levels": [
+            2,
+            3,
+            4
+          ],
+          "how": "Edit a draft to a third shorter without losing meaning."
+        }
+      ],
+      "challenges": [
+        {
+          "id": "pw-c1",
+          "title": "Write a project report",
+          "how": "Write a 2-page report on a project.",
+          "evidence": "Feedback from a reader."
+        },
+        {
+          "id": "pw-c2",
+          "title": "Cold email",
+          "how": "Write an email to a professor about research, reviewed by a senior before sending.",
+          "evidence": "The reviewed draft."
+        }
+      ],
+      "resources": [
+        {
+          "title": "Purdue Online Writing Lab",
+          "provider": "Purdue University",
+          "url": "https://owl.purdue.edu/",
+          "verification": "known_open_resource",
+          "note": ""
+        }
+      ],
+      "reflection_prompts": [
+        "What did your reader misunderstand?",
+        "Which sentence could you cut?"
+      ],
+      "taxonomy_skill": null
+    },
+    {
+      "id": "interview_communication",
+      "name": "Interview Communication",
+      "description": "Answering interview questions clearly, including thinking aloud while solving.",
+      "rubric": [
+        "I freeze or go quiet in interviews.",
+        "I answer but struggle to think aloud.",
+        "I explain my thinking and answer behavioural questions with examples.",
+        "I handle tough follow-ups calmly and steer the conversation."
+      ],
+      "objectives": {
+        "1": "Prepare answers to 5 common questions using real examples.",
+        "2": "Think aloud while solving a coding problem.",
+        "3": "Do a full mock interview with feedback.",
+        "4": "Handle a panel or stress interview calmly."
+      },
+      "tasks": [
+        {
+          "id": "ic-star",
+          "title": "Example bank",
+          "minutes": 30,
+          "levels": [
+            1,
+            2,
+            3
+          ],
+          "how": "Write 5 real examples from your own experience as situation, task, action, result. Use only things that happened."
+        },
+        {
+          "id": "ic-aloud",
+          "title": "Think aloud",
+          "minutes": 30,
+          "levels": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "how": "Solve one problem while narrating every step to a recorder or friend."
+        },
+        {
+          "id": "ic-mock",
+          "title": "Mock interview",
+          "minutes": 45,
+          "levels": [
+            2,
+            3,
+            4
+          ],
+          "how": "A 30-minute mock interview with a peer, then swap."
+        }
+      ],
+      "challenges": [
+        {
+          "id": "ic-c1",
+          "title": "Mock with a senior",
+          "how": "Ask a senior to take a mock interview.",
+          "evidence": "Their written feedback."
+        },
+        {
+          "id": "ic-c2",
+          "title": "Record and review",
+          "how": "Record a mock and review it.",
+          "evidence": "Your notes on pauses and clarity."
+        }
+      ],
+      "resources": [
+        {
+          "title": "Your example bank in LearnMate",
+          "provider": "LearnMate",
+          "url": null,
+          "verification": "offline_practice",
+          "note": "Use your resume entries as the source for examples."
+        }
+      ],
+      "reflection_prompts": [
+        "Which question surprised you?",
+        "Where did you go quiet?"
+      ],
+      "taxonomy_skill": null
+    },
+    {
+      "id": "negotiation",
+      "name": "Negotiation",
+      "description": "Reaching agreements that work for both sides.",
+      "rubric": [
+        "I avoid negotiating.",
+        "I negotiate but give in quickly.",
+        "I prepare and find options that work for both sides.",
+        "I negotiate complex deals calmly."
+      ],
+      "objectives": {
+        "1": "Prepare what you want and your fallback before a discussion.",
+        "2": "Ask questions to understand the other side's needs.",
+        "3": "Propose options that trade things of different value.",
+        "4": "Negotiate for a team or organisation."
+      },
+      "tasks": [
+        {
+          "id": "ng-prep",
+          "title": "Prepare a position",
+          "minutes": 15,
+          "levels": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "how": "Before a group decision, write your goal, your limit and the other side's likely needs."
+        },
+        {
+          "id": "ng-ask",
+          "title": "Ask why",
+          "minutes": 15,
+          "levels": [
+            2,
+            3,
+            4
+          ],
+          "how": "In one discussion, ask 'what matters most to you?' before proposing."
+        },
+        {
+          "id": "ng-sponsor",
+          "title": "Sponsorship practice",
+          "minutes": 30,
+          "levels": [
+            3,
+            4
+          ],
+          "how": "Role-play a sponsorship request for a club event."
+        }
+      ],
+      "challenges": [
+        {
+          "id": "ng-c1",
+          "title": "Club sponsorship",
+          "how": "Take part in a sponsorship or vendor discussion for an event.",
+          "evidence": "Outcome and what you traded."
+        },
+        {
+          "id": "ng-c2",
+          "title": "Role-play",
+          "how": "Role-play a salary or scope discussion with a peer.",
+          "evidence": "Peer feedback."
+        }
+      ],
+      "resources": [
+        {
+          "title": "Program on Negotiation (free articles)",
+          "provider": "Harvard Law School",
+          "url": "https://www.pon.harvard.edu/",
+          "verification": "known_open_resource",
+          "note": ""
+        }
+      ],
+      "reflection_prompts": [
+        "What did the other side care about most?",
+        "What did you concede, and was it worth it?"
+      ],
+      "taxonomy_skill": null
+    }
+  ]
+}

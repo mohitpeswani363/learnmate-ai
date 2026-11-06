@@ -1,0 +1,112 @@
+{
+  "_meta": {
+    "description": "Verified IIT Patna academic rules used by LearnMate AI. Each rule is copied from the official B.Tech Ordinances and Regulations and cites its clause. 'conditions' is a machine-readable restatement for the future Academic Rule Validation Engine; the 'description' field is the authoritative human-readable paraphrase.",
+    "schema_version": 1,
+    "excluded_rules_note": "Clause 8.4(b) (30-50 credits per semester) is included with verification_status 'partially_verified': the clause text is verified in the 2019 ordinance, but the revised CSE curriculum lists semester totals of about 21-23.5 credits, so the ordinance appears to use a different credit scale. The rule engine therefore never uses it to mark a plan INVALID or VALID; it only produces NEEDS_VERIFICATION."
+  },
+  "rules": [
+    {
+      "rule_id": "IITP-BTECH-ATT-75",
+      "title": "Minimum 75% attendance per course",
+      "description": "A student must attend at least 75 percent of the total classes in each course. A student below 75 percent in a course is debarred from appearing in that course's examination.",
+      "clause": "4.1",
+      "conditions": [
+        {
+          "metric": "course_attendance_percent",
+          "operator": ">=",
+          "value": 75,
+          "scope": "per_course",
+          "on_violation": "debarred_from_course_examination"
+        }
+      ],
+      "applicable_programme": "B.Tech (all programmes)",
+      "source_id": "SRC-BTECH-ORDINANCE",
+      "source_url": "https://academics.iitp.ac.in/images/regulation/B.Tech_Ordinance_2019_onwards.pdf",
+      "last_verified": "2026-11-06",
+      "verification_status": "verified",
+      "notes": []
+    },
+    {
+      "rule_id": "IITP-BTECH-Y1-BEFORE-Y3",
+      "title": "Pass all first-year courses before third-year registration",
+      "description": "A student must pass all first-year courses before registering for third-year courses.",
+      "clause": "8.4(a)",
+      "conditions": [
+        {
+          "metric": "all_first_year_courses_passed",
+          "operator": "==",
+          "value": true,
+          "scope": "registration",
+          "applies_when": "registering_for_year_3_courses",
+          "on_violation": "registration_for_year_3_courses_not_permitted"
+        }
+      ],
+      "applicable_programme": "B.Tech (all programmes)",
+      "source_id": "SRC-BTECH-ORDINANCE",
+      "source_url": "https://academics.iitp.ac.in/images/regulation/B.Tech_Ordinance_2019_onwards.pdf",
+      "last_verified": "2026-11-06",
+      "verification_status": "verified",
+      "notes": [
+        "This is the only course-registration precondition stated in the ordinance. Course-level prerequisites are not listed in the CSE curriculum source."
+      ]
+    },
+    {
+      "rule_id": "IITP-BTECH-CPI-MIN-5",
+      "title": "Minimum CPI of 5.0",
+      "description": "A student who fails to secure a CPI of 5.0 at the end of any semester faces required departure (subject to exceptions in the ordinance), and a CPI of 5.00 or more is required at the end of the semester in which all degree requirements are completed.",
+      "clause": "12.1(a); 19.1(c)",
+      "conditions": [
+        {
+          "metric": "cpi",
+          "operator": ">=",
+          "value": 5.0,
+          "scope": "end_of_every_semester",
+          "on_violation": "academic_standing_review_per_clause_12_1"
+        },
+        {
+          "metric": "cpi",
+          "operator": ">=",
+          "value": 5.0,
+          "scope": "graduation",
+          "on_violation": "degree_requirements_not_met"
+        }
+      ],
+      "applicable_programme": "B.Tech (all programmes)",
+      "source_id": "SRC-BTECH-ORDINANCE",
+      "source_url": "https://academics.iitp.ac.in/images/regulation/B.Tech_Ordinance_2019_onwards.pdf",
+      "last_verified": "2026-11-06",
+      "verification_status": "verified",
+      "notes": [
+        "Clause 12.1(a) contains exceptions; LearnMate should present this as an academic-standing warning, never as a final decision."
+      ]
+    },
+    {
+      "rule_id": "IITP-BTECH-SEM-CREDITS",
+      "title": "Normal semester credit range",
+      "description": "Normally, the credits registered in a semester should be at least 30 and at most 50.",
+      "clause": "8.4(b)",
+      "conditions": [
+        {
+          "metric": "semester_registered_credits",
+          "operator": "between",
+          "value": [
+            30,
+            50
+          ],
+          "scope": "registration",
+          "applies_when": "registering_for_semester",
+          "on_violation": "registration_outside_normal_credit_range"
+        }
+      ],
+      "applicable_programme": "B.Tech (all programmes)",
+      "source_id": "SRC-BTECH-ORDINANCE",
+      "source_url": "https://academics.iitp.ac.in/images/regulation/B.Tech_Ordinance_2019_onwards.pdf",
+      "last_verified": "2026-11-06",
+      "verification_status": "partially_verified",
+      "notes": [
+        "Clause text verified in the 2019 ordinance; the word 'normally' implies exceptions.",
+        "Applicability to the revised CSE curriculum is unconfirmed: its semester totals (about 21-23.5) suggest a different credit scale."
+      ]
+    }
+  ]
+}

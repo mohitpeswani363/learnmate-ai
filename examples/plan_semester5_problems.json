@@ -1,0 +1,11 @@
+{
+  "_comment": "Example registration plan with deliberate problems, for demonstrating the rule engine.",
+  "plan_type": "registration",
+  "target_semester": 5,
+  "courses": [
+    {"code": "CS3101", "action": "register", "semester": 5, "credits": 4.5},
+    {"code": "CS3102", "action": "register", "semester": 5, "credits": 3.0},
+    {"code": "CS1201", "action": "register", "semester": 5},
+    {"code": "CS3105", "action": "register", "semester": 5, "title": "Software Engineering"}
+  ]
+}

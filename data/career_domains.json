@@ -1,0 +1,2153 @@
+{
+  "_meta": {
+    "version": "2026.11.1",
+    "description": "LearnMate career domain guidance. Technical and business skill requirements live in career_skill_map.json under the same id.",
+    "disclaimer": "GUIDANCE ONLY. Skills, projects and activities are LearnMate recommendations, not mandatory qualifications, IIT Patna requirements or a guarantee of any outcome. Mandatory qualifications are listed only when an official source is stored; none are stored yet.",
+    "categories": {
+      "technology": "Technology",
+      "management": "Management and Business",
+      "academic_other": "Academic and Other Domains"
+    },
+    "iitp_courses_note": "Course codes are IIT Patna courses from the verified Knowledge Base; their relevance to a career is LearnMate's judgement.",
+    "open_resource_verification": "Well-known free provider. The link was not re-checked in this offline build; confirm it opens before relying on it."
+  },
+  "extra_resources": [
+    {
+      "id": "MDN",
+      "title": "MDN Web Docs",
+      "provider": "Mozilla",
+      "url": "https://developer.mozilla.org/",
+      "skills": [
+        "web_development"
+      ],
+      "verification": "known_open_resource"
+    },
+    {
+      "id": "ODIN",
+      "title": "The Odin Project",
+      "provider": "The Odin Project",
+      "url": "https://www.theodinproject.com/",
+      "skills": [
+        "web_development"
+      ],
+      "verification": "known_open_resource"
+    },
+    {
+      "id": "ANDROID-COURSES",
+      "title": "Android Developers courses",
+      "provider": "Google",
+      "url": "https://developer.android.com/courses",
+      "skills": [
+        "mobile_development"
+      ],
+      "verification": "known_open_resource"
+    },
+    {
+      "id": "AWS-SKILLBUILDER",
+      "title": "AWS Skill Builder (free tier courses)",
+      "provider": "Amazon Web Services",
+      "url": "https://skillbuilder.aws/",
+      "skills": [
+        "cloud_computing"
+      ],
+      "verification": "known_open_resource"
+    },
+    {
+      "id": "GCP-SKILLS",
+      "title": "Google Cloud Skills Boost",
+      "provider": "Google",
+      "url": "https://www.cloudskillsboost.google/",
+      "skills": [
+        "cloud_computing"
+      ],
+      "verification": "known_open_resource"
+    },
+    {
+      "id": "OWASP-TOP10",
+      "title": "OWASP Top 10",
+      "provider": "OWASP Foundation",
+      "url": "https://owasp.org/www-project-top-ten/",
+      "skills": [
+        "security_fundamentals"
+      ],
+      "verification": "known_open_resource"
+    },
+    {
+      "id": "KAGGLE-LEARN",
+      "title": "Kaggle Learn",
+      "provider": "Kaggle",
+      "url": "https://www.kaggle.com/learn",
+      "skills": [
+        "machine_learning",
+        "data_processing",
+        "analytics"
+      ],
+      "verification": "known_open_resource"
+    },
+    {
+      "id": "FASTAI",
+      "title": "Practical Deep Learning for Coders",
+      "provider": "fast.ai",
+      "url": "https://course.fast.ai/",
+      "skills": [
+        "deep_learning",
+        "machine_learning"
+      ],
+      "verification": "known_open_resource"
+    },
+    {
+      "id": "KHAN-FINANCE",
+      "title": "Khan Academy: Finance and capital markets",
+      "provider": "Khan Academy",
+      "url": "https://www.khanacademy.org/economics-finance-domain/core-finance",
+      "skills": [
+        "finance_fundamentals"
+      ],
+      "verification": "known_open_resource"
+    },
+    {
+      "id": "KHAN-ECON",
+      "title": "Khan Academy: Microeconomics and Macroeconomics",
+      "provider": "Khan Academy",
+      "url": "https://www.khanacademy.org/economics-finance-domain",
+      "skills": [
+        "economics"
+      ],
+      "verification": "known_open_resource"
+    },
+    {
+      "id": "INVESTOPEDIA",
+      "title": "Investopedia (look up terms)",
+      "provider": "Investopedia",
+      "url": "https://www.investopedia.com/",
+      "skills": [
+        "finance_fundamentals"
+      ],
+      "verification": "known_open_resource"
+    },
+    {
+      "id": "MODE-SQL",
+      "title": "Mode SQL Tutorial",
+      "provider": "Mode",
+      "url": "https://mode.com/sql-tutorial/",
+      "skills": [
+        "databases",
+        "analytics"
+      ],
+      "verification": "known_open_resource"
+    },
+    {
+      "id": "STARTUP-SCHOOL",
+      "title": "Startup School",
+      "provider": "Y Combinator",
+      "url": "https://www.startupschool.org/",
+      "skills": [
+        "business_fundamentals",
+        "product_thinking"
+      ],
+      "verification": "known_open_resource"
+    },
+    {
+      "id": "SKILLSHOP",
+      "title": "Google Skillshop (Analytics and Ads courses)",
+      "provider": "Google",
+      "url": "https://skillshop.withgoogle.com/",
+      "skills": [
+        "marketing_fundamentals",
+        "analytics"
+      ],
+      "verification": "known_open_resource"
+    },
+    {
+      "id": "NNG",
+      "title": "Nielsen Norman Group articles",
+      "provider": "Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/",
+      "skills": [
+        "design_fundamentals",
+        "user_research"
+      ],
+      "verification": "known_open_resource"
+    },
+    {
+      "id": "PRS",
+      "title": "PRS Legislative Research",
+      "provider": "PRS India",
+      "url": "https://prsindia.org/",
+      "skills": [
+        "public_policy"
+      ],
+      "verification": "known_open_resource"
+    },
+    {
+      "id": "PIB",
+      "title": "Press Information Bureau releases",
+      "provider": "Government of India",
+      "url": "https://pib.gov.in/",
+      "skills": [
+        "general_awareness",
+        "public_policy"
+      ],
+      "verification": "known_open_resource"
+    },
+    {
+      "id": "NCERT",
+      "title": "NCERT textbooks (free PDFs)",
+      "provider": "NCERT",
+      "url": "https://ncert.nic.in/textbook.php",
+      "skills": [
+        "general_awareness",
+        "economics"
+      ],
+      "verification": "known_open_resource"
+    },
+    {
+      "id": "UPSC",
+      "title": "UPSC official website (exam notices)",
+      "provider": "Union Public Service Commission",
+      "url": "https://upsc.gov.in/",
+      "skills": [
+        "general_awareness"
+      ],
+      "verification": "known_open_resource"
+    },
+    {
+      "id": "ARDUINO-DOCS",
+      "title": "Arduino documentation",
+      "provider": "Arduino",
+      "url": "https://docs.arduino.cc/",
+      "skills": [
+        "embedded_systems"
+      ],
+      "verification": "known_open_resource"
+    },
+    {
+      "id": "FREERTOS",
+      "title": "FreeRTOS documentation",
+      "provider": "FreeRTOS",
+      "url": "https://www.freertos.org/",
+      "skills": [
+        "embedded_systems",
+        "operating_systems"
+      ],
+      "verification": "known_open_resource"
+    },
+    {
+      "id": "BOOK-CASE-IN-POINT",
+      "title": "Case in Point (Cosentino)",
+      "provider": "Library book",
+      "url": null,
+      "skills": [
+        "business_strategy",
+        "problem_solving"
+      ],
+      "verification": "library_book"
+    }
+  ],
+  "domains": [
+    {
+      "id": "software_engineering",
+      "label": "Software Engineering",
+      "category": "technology",
+      "summary": "Designing, building and maintaining software products.",
+      "entry_roles": [
+        "Software engineering intern",
+        "Graduate software engineer"
+      ],
+      "soft_skills": [
+        {
+          "id": "problem_solving",
+          "why": "Interviews are live problem solving."
+        },
+        {
+          "id": "interview_communication",
+          "why": "You must explain your approach while coding."
+        },
+        {
+          "id": "teamwork",
+          "why": "Code is built and reviewed in teams."
+        }
+      ],
+      "projects": [
+        {
+          "id": "se-api",
+          "title": "REST API with tests",
+          "description": "A small back-end service (e.g. a library or hostel-complaint tracker) with a database, input validation and automated tests.",
+          "skills": [
+            "programming",
+            "databases",
+            "software_tools"
+          ],
+          "level": "intermediate",
+          "evidence": "Public repository with README and passing tests."
+        },
+        {
+          "id": "se-dsa-lib",
+          "title": "Data structures library",
+          "description": "Implement a heap, trie and LRU cache with unit tests and complexity notes.",
+          "skills": [
+            "data_structures",
+            "algorithms",
+            "programming"
+          ],
+          "level": "intermediate",
+          "evidence": "Repository with tests and a benchmark table you measured."
+        },
+        {
+          "id": "se-oss",
+          "title": "Open-source contribution",
+          "description": "Fix a documented issue in an open-source project you use.",
+          "skills": [
+            "software_tools",
+            "programming"
+          ],
+          "level": "advanced",
+          "evidence": "Link to the merged pull request."
+        }
+      ],
+      "activities": [
+        {
+          "title": "Timed DSA practice",
+          "kind": "practice",
+          "detail": "3-4 problems a week on LeetCode or CSES, then review the editorial."
+        },
+        {
+          "title": "Mock interviews",
+          "kind": "practice",
+          "detail": "Pair with a classmate weekly; one codes and explains, the other asks follow-ups."
+        },
+        {
+          "title": "Coding contests",
+          "kind": "competition",
+          "detail": "Virtual Codeforces rounds to practise under time pressure."
+        }
+      ],
+      "iitp_courses": [
+        "CS1201",
+        "CS2101",
+        "CS2202",
+        "CS2204",
+        "CS3101",
+        "CS3102"
+      ],
+      "open_resources": [
+        "LEETCODE",
+        "CSES",
+        "CODEFORCES",
+        "MISSING-SEMESTER",
+        "PRO-GIT"
+      ],
+      "experience": [
+        "Internship through the institute Training and Placement process or off-campus applications",
+        "Open-source programmes such as Google Summer of Code (check each year's rules)"
+      ],
+      "resume_format": "software",
+      "qualifications": {
+        "mandatory": [],
+        "note": "LearnMate has no verified list of mandatory qualifications for this path. Requirements differ by employer and change each year; read the actual job posting or the Training and Placement notice."
+      }
+    },
+    {
+      "id": "ai_ml",
+      "label": "AI and Machine Learning",
+      "category": "technology",
+      "summary": "Building models that learn from data, and the systems that run them.",
+      "entry_roles": [
+        "ML/AI research intern",
+        "Machine learning engineer (entry level)"
+      ],
+      "soft_skills": [
+        {
+          "id": "critical_thinking",
+          "why": "Judging whether a result is real or an artefact."
+        },
+        {
+          "id": "professional_writing",
+          "why": "Experiments must be written up clearly."
+        },
+        {
+          "id": "presentation_skills",
+          "why": "Explaining models to non-specialists."
+        }
+      ],
+      "projects": [
+        {
+          "id": "ml-baseline",
+          "title": "End-to-end ML project",
+          "description": "Pick a public dataset, build a baseline and an improved model, and report honest validation results.",
+          "skills": [
+            "machine_learning",
+            "data_processing",
+            "statistics"
+          ],
+          "level": "intermediate",
+          "evidence": "Notebook or repo with data split, metrics you measured and limitations."
+        },
+        {
+          "id": "ml-from-scratch",
+          "title": "Model from scratch",
+          "description": "Implement logistic regression and a small neural network with NumPy only.",
+          "skills": [
+            "machine_learning",
+            "linear_algebra",
+            "programming"
+          ],
+          "level": "intermediate",
+          "evidence": "Repo comparing your implementation with a library version."
+        },
+        {
+          "id": "ml-paper",
+          "title": "Reproduce a paper result",
+          "description": "Reproduce one table or figure from a published paper at small scale.",
+          "skills": [
+            "deep_learning",
+            "research_methods"
+          ],
+          "level": "advanced",
+          "evidence": "Write-up of what matched, what did not, and why."
+        }
+      ],
+      "activities": [
+        {
+          "title": "Kaggle playground competitions",
+          "kind": "competition",
+          "detail": "Low-stakes practice with feedback from a leaderboard."
+        },
+        {
+          "title": "Paper reading",
+          "kind": "reading",
+          "detail": "One paper a fortnight; write a five-line summary."
+        },
+        {
+          "title": "Linear algebra and probability refresh",
+          "kind": "course",
+          "detail": "Revisit MA1101 and MA1201 material before deep learning."
+        }
+      ],
+      "iitp_courses": [
+        "MA1101",
+        "MA1201",
+        "CS2202"
+      ],
+      "open_resources": [
+        "NPTEL",
+        "KAGGLE-LEARN",
+        "FASTAI",
+        "3B1B-LINALG",
+        "KHAN-STATS"
+      ],
+      "experience": [
+        "Research internship with a faculty member (ask about ongoing projects)",
+        "Industry ML internships"
+      ],
+      "resume_format": "research",
+      "qualifications": {
+        "mandatory": [],
+        "note": "LearnMate has no verified list of mandatory qualifications for this path. Requirements differ by employer and change each year; read the actual job posting or the Training and Placement notice."
+      }
+    },
+    {
+      "id": "data_science",
+      "label": "Data Science",
+      "category": "technology",
+      "summary": "Answering questions with data through analysis, statistics and modelling.",
+      "entry_roles": [
+        "Data analyst intern",
+        "Data scientist (entry level)"
+      ],
+      "soft_skills": [
+        {
+          "id": "communication",
+          "why": "Insights must be understood by decision makers."
+        },
+        {
+          "id": "critical_thinking",
+          "why": "Avoiding misleading conclusions."
+        },
+        {
+          "id": "presentation_skills",
+          "why": "Telling a story with charts."
+        }
+      ],
+      "projects": [
+        {
+          "id": "ds-eda",
+          "title": "Exploratory analysis report",
+          "description": "Analyse a public dataset (e.g. Indian government open data) and write up 3 findings with charts.",
+          "skills": [
+            "data_processing",
+            "statistics",
+            "analytics"
+          ],
+          "level": "foundation",
+          "evidence": "Report with code, charts and stated limitations."
+        },
+        {
+          "id": "ds-sql",
+          "title": "SQL analytics case",
+          "description": "Load a sample sales dataset into a database and answer 10 business questions in SQL.",
+          "skills": [
+            "databases",
+            "analytics"
+          ],
+          "level": "intermediate",
+          "evidence": "Repo with queries and results."
+        },
+        {
+          "id": "ds-model",
+          "title": "Prediction with evaluation",
+          "description": "Build and evaluate a predictive model with a proper train/test split.",
+          "skills": [
+            "machine_learning",
+            "statistics"
+          ],
+          "level": "intermediate",
+          "evidence": "Metrics you measured and a confusion matrix or error analysis."
+        }
+      ],
+      "activities": [
+        {
+          "title": "Weekly SQL practice",
+          "kind": "practice",
+          "detail": "10 SQL problems a week."
+        },
+        {
+          "title": "Data storytelling",
+          "kind": "practice",
+          "detail": "Turn one analysis a month into a one-page summary."
+        }
+      ],
+      "iitp_courses": [
+        "MA1201",
+        "CS2202"
+      ],
+      "open_resources": [
+        "KHAN-STATS",
+        "SQLBOLT",
+        "MODE-SQL",
+        "KAGGLE-LEARN"
+      ],
+      "experience": [
+        "Analytics internships",
+        "Data projects for student clubs or institute events"
+      ],
+      "resume_format": "software",
+      "qualifications": {
+        "mandatory": [],
+        "note": "LearnMate has no verified list of mandatory qualifications for this path. Requirements differ by employer and change each year; read the actual job posting or the Training and Placement notice."
+      }
+    },
+    {
+      "id": "cybersecurity",
+      "label": "Cybersecurity",
+      "category": "technology",
+      "summary": "Protecting systems, networks and data from attacks.",
+      "entry_roles": [
+        "Security analyst intern",
+        "Application security engineer (entry level)"
+      ],
+      "soft_skills": [
+        {
+          "id": "critical_thinking",
+          "why": "Thinking like an attacker."
+        },
+        {
+          "id": "professional_writing",
+          "why": "Clear vulnerability reports."
+        },
+        {
+          "id": "teamwork",
+          "why": "Incident response is a team effort."
+        }
+      ],
+      "projects": [
+        {
+          "id": "sec-ctf",
+          "title": "CTF write-ups",
+          "description": "Solve beginner CTF challenges and publish write-ups.",
+          "skills": [
+            "security_fundamentals",
+            "problem_solving"
+          ],
+          "level": "foundation",
+          "evidence": "Write-ups for solved challenges."
+        },
+        {
+          "id": "sec-webapp",
+          "title": "Secure a vulnerable web app",
+          "description": "Find and fix OWASP Top 10 issues in an intentionally vulnerable practice app on your own machine.",
+          "skills": [
+            "security_fundamentals",
+            "web_development"
+          ],
+          "level": "intermediate",
+          "evidence": "Report listing each issue, fix and test."
+        },
+        {
+          "id": "sec-net",
+          "title": "Network traffic lab",
+          "description": "Capture and explain traffic for common protocols on your own network.",
+          "skills": [
+            "computer_networks",
+            "security_fundamentals"
+          ],
+          "level": "intermediate",
+          "evidence": "Lab notes with annotated captures."
+        }
+      ],
+      "activities": [
+        {
+          "title": "CTF competitions",
+          "kind": "competition",
+          "detail": "Join beginner-friendly online CTFs."
+        },
+        {
+          "title": "Responsible practice",
+          "kind": "practice",
+          "detail": "Only test systems you own or are explicitly allowed to test."
+        }
+      ],
+      "iitp_courses": [
+        "CS3101",
+        "CS3102"
+      ],
+      "open_resources": [
+        "OWASP-TOP10",
+        "GFG",
+        "OSTEP"
+      ],
+      "experience": [
+        "Security internships",
+        "Bug bounty programmes (follow each programme's rules)"
+      ],
+      "resume_format": "software",
+      "qualifications": {
+        "mandatory": [],
+        "note": "LearnMate has no verified list of mandatory qualifications for this path. Requirements differ by employer and change each year; read the actual job posting or the Training and Placement notice."
+      }
+    },
+    {
+      "id": "cloud_computing",
+      "label": "Cloud Computing",
+      "category": "technology",
+      "summary": "Running and automating software on cloud infrastructure.",
+      "entry_roles": [
+        "Cloud/DevOps intern",
+        "Site reliability engineer (entry level)"
+      ],
+      "soft_skills": [
+        {
+          "id": "problem_solving",
+          "why": "Debugging production systems."
+        },
+        {
+          "id": "professional_writing",
+          "why": "Runbooks and post-mortems."
+        },
+        {
+          "id": "teamwork",
+          "why": "On-call work is shared."
+        }
+      ],
+      "projects": [
+        {
+          "id": "cloud-deploy",
+          "title": "Deploy a web app with CI/CD",
+          "description": "Containerise an app and deploy it with an automated pipeline on a free tier.",
+          "skills": [
+            "cloud_computing",
+            "software_tools"
+          ],
+          "level": "intermediate",
+          "evidence": "Repo with pipeline config and a short architecture note."
+        },
+        {
+          "id": "cloud-iac",
+          "title": "Infrastructure as code",
+          "description": "Describe a small environment (network, VM, storage) as code and recreate it from scratch.",
+          "skills": [
+            "cloud_computing",
+            "computer_networks"
+          ],
+          "level": "intermediate",
+          "evidence": "Repo and a diagram."
+        },
+        {
+          "id": "cloud-monitor",
+          "title": "Monitoring dashboard",
+          "description": "Add logging, metrics and alerts to a deployed service.",
+          "skills": [
+            "cloud_computing",
+            "operating_systems"
+          ],
+          "level": "advanced",
+          "evidence": "Screenshots of dashboards and an alert you triggered."
+        }
+      ],
+      "activities": [
+        {
+          "title": "Linux command line practice",
+          "kind": "practice",
+          "detail": "Daily use of a Linux shell; work through The Missing Semester."
+        },
+        {
+          "title": "Free-tier labs",
+          "kind": "practice",
+          "detail": "Follow guided labs; shut resources down to avoid charges."
+        }
+      ],
+      "iitp_courses": [
+        "CS2204",
+        "CS3101",
+        "CS3102"
+      ],
+      "open_resources": [
+        "AWS-SKILLBUILDER",
+        "GCP-SKILLS",
+        "MISSING-SEMESTER"
+      ],
+      "experience": [
+        "DevOps or cloud internships",
+        "Maintaining infrastructure for a club website"
+      ],
+      "resume_format": "software",
+      "qualifications": {
+        "mandatory": [],
+        "note": "LearnMate has no verified list of mandatory qualifications for this path. Requirements differ by employer and change each year; read the actual job posting or the Training and Placement notice."
+      }
+    },
+    {
+      "id": "web_development",
+      "label": "Web Development",
+      "category": "technology",
+      "summary": "Building websites and web applications, front end and back end.",
+      "entry_roles": [
+        "Web developer intern",
+        "Full-stack developer (entry level)"
+      ],
+      "soft_skills": [
+        {
+          "id": "communication",
+          "why": "Working with designers and clients."
+        },
+        {
+          "id": "time_management",
+          "why": "Shipping features on deadlines."
+        },
+        {
+          "id": "teamwork",
+          "why": "Front and back end teams collaborate."
+        }
+      ],
+      "projects": [
+        {
+          "id": "web-fullstack",
+          "title": "Full-stack app",
+          "description": "A full-stack app (e.g. a lost-and-found board) with authentication and a database.",
+          "skills": [
+            "web_development",
+            "databases"
+          ],
+          "level": "intermediate",
+          "evidence": "Live link or repo with setup steps."
+        },
+        {
+          "id": "web-a11y",
+          "title": "Accessible responsive site",
+          "description": "Build a responsive site and fix accessibility issues found with an audit tool.",
+          "skills": [
+            "web_development",
+            "design_fundamentals"
+          ],
+          "level": "foundation",
+          "evidence": "Audit before/after you ran."
+        },
+        {
+          "id": "web-api",
+          "title": "Public API client",
+          "description": "A front end that consumes a public API with loading, error and empty states.",
+          "skills": [
+            "web_development",
+            "programming"
+          ],
+          "level": "foundation",
+          "evidence": "Repo and screenshots."
+        }
+      ],
+      "activities": [
+        {
+          "title": "Build in public",
+          "kind": "practice",
+          "detail": "Ship one small feature a week."
+        },
+        {
+          "title": "Hackathons",
+          "kind": "competition",
+          "detail": "Team hackathons to build quickly under constraints."
+        }
+      ],
+      "iitp_courses": [
+        "CS2202",
+        "CS2204",
+        "CS3102"
+      ],
+      "open_resources": [
+        "MDN",
+        "ODIN",
+        "SQLBOLT"
+      ],
+      "experience": [
+        "Web internships",
+        "Websites for student clubs or events"
+      ],
+      "resume_format": "software",
+      "qualifications": {
+        "mandatory": [],
+        "note": "LearnMate has no verified list of mandatory qualifications for this path. Requirements differ by employer and change each year; read the actual job posting or the Training and Placement notice."
+      }
+    },
+    {
+      "id": "app_development",
+      "label": "App Development",
+      "category": "technology",
+      "summary": "Building mobile apps for Android, iOS or cross-platform.",
+      "entry_roles": [
+        "Mobile developer intern",
+        "App developer (entry level)"
+      ],
+      "soft_skills": [
+        {
+          "id": "teamwork",
+          "why": "Apps are built by small teams."
+        },
+        {
+          "id": "time_management",
+          "why": "Release cycles have deadlines."
+        },
+        {
+          "id": "communication",
+          "why": "Understanding user feedback."
+        }
+      ],
+      "projects": [
+        {
+          "id": "app-utility",
+          "title": "Campus utility app",
+          "description": "An app that solves a real problem you have (e.g. timetable or mess menu) with offline storage.",
+          "skills": [
+            "mobile_development",
+            "databases"
+          ],
+          "level": "intermediate",
+          "evidence": "Repo, screenshots and an installable build."
+        },
+        {
+          "id": "app-api",
+          "title": "App with a backend",
+          "description": "An app that syncs with a small backend you wrote.",
+          "skills": [
+            "mobile_development",
+            "web_development"
+          ],
+          "level": "intermediate",
+          "evidence": "Repo with both parts."
+        },
+        {
+          "id": "app-publish",
+          "title": "Published app",
+          "description": "Publish an app to a store or a public release page.",
+          "skills": [
+            "mobile_development",
+            "software_tools"
+          ],
+          "level": "advanced",
+          "evidence": "Store or release link."
+        }
+      ],
+      "activities": [
+        {
+          "title": "Platform codelabs",
+          "kind": "practice",
+          "detail": "Work through official codelabs."
+        },
+        {
+          "title": "Hackathons",
+          "kind": "competition",
+          "detail": "Build a prototype app in a weekend."
+        }
+      ],
+      "iitp_courses": [
+        "CS2202",
+        "CS2204"
+      ],
+      "open_resources": [
+        "ANDROID-COURSES",
+        "MDN"
+      ],
+      "experience": [
+        "App development internships",
+        "Apps for student clubs"
+      ],
+      "resume_format": "software",
+      "qualifications": {
+        "mandatory": [],
+        "note": "LearnMate has no verified list of mandatory qualifications for this path. Requirements differ by employer and change each year; read the actual job posting or the Training and Placement notice."
+      }
+    },
+    {
+      "id": "embedded_systems",
+      "label": "Embedded Systems",
+      "category": "technology",
+      "summary": "Software for microcontrollers and devices with tight resource limits.",
+      "entry_roles": [
+        "Embedded software intern",
+        "Firmware engineer (entry level)"
+      ],
+      "soft_skills": [
+        {
+          "id": "problem_solving",
+          "why": "Debugging with limited visibility."
+        },
+        {
+          "id": "teamwork",
+          "why": "Hardware and software teams work together."
+        },
+        {
+          "id": "professional_writing",
+          "why": "Datasheet-level documentation."
+        }
+      ],
+      "projects": [
+        {
+          "id": "emb-sensor",
+          "title": "Sensor data logger",
+          "description": "Read a sensor on a microcontroller and log data with timestamps.",
+          "skills": [
+            "embedded_systems",
+            "programming"
+          ],
+          "level": "foundation",
+          "evidence": "Repo, wiring diagram and sample data."
+        },
+        {
+          "id": "emb-rtos",
+          "title": "RTOS task scheduling",
+          "description": "Run multiple tasks on an RTOS and measure their timing.",
+          "skills": [
+            "embedded_systems",
+            "operating_systems"
+          ],
+          "level": "intermediate",
+          "evidence": "Timing measurements you recorded."
+        },
+        {
+          "id": "emb-driver",
+          "title": "Bare-metal driver",
+          "description": "Write a register-level driver for a peripheral (e.g. UART).",
+          "skills": [
+            "embedded_systems",
+            "computer_architecture"
+          ],
+          "level": "advanced",
+          "evidence": "Repo with test output."
+        }
+      ],
+      "activities": [
+        {
+          "title": "Lab time",
+          "kind": "practice",
+          "detail": "Use lab kits where available; ask your instructors about access."
+        },
+        {
+          "title": "Robotics or electronics projects",
+          "kind": "club",
+          "detail": "Team builds with mixed hardware and software skills."
+        }
+      ],
+      "iitp_courses": [
+        "CS2102",
+        "CS2206",
+        "CS3101"
+      ],
+      "open_resources": [
+        "ARDUINO-DOCS",
+        "FREERTOS",
+        "NAND2TETRIS",
+        "BOOK-PATTERSON-HENNESSY"
+      ],
+      "experience": [
+        "Embedded or semiconductor internships",
+        "Robotics competitions"
+      ],
+      "resume_format": "software",
+      "qualifications": {
+        "mandatory": [],
+        "note": "LearnMate has no verified list of mandatory qualifications for this path. Requirements differ by employer and change each year; read the actual job posting or the Training and Placement notice."
+      }
+    },
+    {
+      "id": "product_management",
+      "label": "Product Management",
+      "category": "management",
+      "summary": "Deciding what to build and why, and guiding a team to ship it.",
+      "entry_roles": [
+        "Associate product manager (APM) intern",
+        "Product analyst"
+      ],
+      "soft_skills": [
+        {
+          "id": "communication",
+          "why": "PMs align engineering, design and business."
+        },
+        {
+          "id": "leadership",
+          "why": "Leading without authority."
+        },
+        {
+          "id": "critical_thinking",
+          "why": "Prioritising with evidence."
+        }
+      ],
+      "projects": [
+        {
+          "id": "pm-teardown",
+          "title": "Product teardown",
+          "description": "Analyse an app you use: users, problems, metrics and one improvement with a rationale.",
+          "skills": [
+            "product_thinking",
+            "user_research"
+          ],
+          "level": "foundation",
+          "evidence": "A 2-page document."
+        },
+        {
+          "id": "pm-prd",
+          "title": "PRD for a campus problem",
+          "description": "Interview 5 students about a real problem and write a product requirements document.",
+          "skills": [
+            "product_thinking",
+            "user_research",
+            "communication"
+          ],
+          "level": "intermediate",
+          "evidence": "Interview notes and the PRD."
+        },
+        {
+          "id": "pm-ship",
+          "title": "Ship and measure",
+          "description": "Build or no-code a small product, launch it to a few users and track one metric.",
+          "skills": [
+            "product_thinking",
+            "analytics"
+          ],
+          "level": "advanced",
+          "evidence": "Metric you actually measured and what you learnt."
+        }
+      ],
+      "activities": [
+        {
+          "title": "Case practice",
+          "kind": "practice",
+          "detail": "Product-sense and estimation cases with a partner weekly."
+        },
+        {
+          "title": "Product clubs or competitions",
+          "kind": "club",
+          "detail": "Product and case competitions where available."
+        }
+      ],
+      "iitp_courses": [
+        "CS2202"
+      ],
+      "open_resources": [
+        "STARTUP-SCHOOL",
+        "NNG"
+      ],
+      "experience": [
+        "APM or product analyst internships",
+        "Leading a club project from idea to launch"
+      ],
+      "resume_format": "management",
+      "qualifications": {
+        "mandatory": [],
+        "note": "LearnMate has no verified list of mandatory qualifications for this path. Requirements differ by employer and change each year; read the actual job posting or the Training and Placement notice."
+      }
+    },
+    {
+      "id": "business_analytics",
+      "label": "Business Analytics",
+      "category": "management",
+      "summary": "Using data to answer business questions and guide decisions.",
+      "entry_roles": [
+        "Business analyst intern",
+        "Analytics associate"
+      ],
+      "soft_skills": [
+        {
+          "id": "communication",
+          "why": "Findings must be clear to managers."
+        },
+        {
+          "id": "presentation_skills",
+          "why": "Dashboards and decks."
+        },
+        {
+          "id": "critical_thinking",
+          "why": "Questioning the data."
+        }
+      ],
+      "projects": [
+        {
+          "id": "ba-dashboard",
+          "title": "Business dashboard",
+          "description": "Build a dashboard for a public business dataset with 5 key metrics.",
+          "skills": [
+            "analytics",
+            "data_processing"
+          ],
+          "level": "foundation",
+          "evidence": "Screenshots and the data source."
+        },
+        {
+          "id": "ba-sql-case",
+          "title": "SQL business case",
+          "description": "Answer a set of business questions in SQL and summarise recommendations.",
+          "skills": [
+            "databases",
+            "analytics",
+            "communication"
+          ],
+          "level": "intermediate",
+          "evidence": "Queries and a one-page summary."
+        },
+        {
+          "id": "ba-ab",
+          "title": "A/B test analysis",
+          "description": "Analyse a public A/B test dataset and state whether the result is significant.",
+          "skills": [
+            "statistics",
+            "analytics"
+          ],
+          "level": "intermediate",
+          "evidence": "Notebook with the test and interpretation."
+        }
+      ],
+      "activities": [
+        {
+          "title": "Spreadsheet modelling",
+          "kind": "practice",
+          "detail": "Weekly spreadsheet exercises: pivots, lookups, charts."
+        },
+        {
+          "title": "Analytics case competitions",
+          "kind": "competition",
+          "detail": "Where available."
+        }
+      ],
+      "iitp_courses": [
+        "MA1201",
+        "CS2202"
+      ],
+      "open_resources": [
+        "MODE-SQL",
+        "KHAN-STATS",
+        "KAGGLE-LEARN"
+      ],
+      "experience": [
+        "Analytics internships",
+        "Analysis for a club or institute event"
+      ],
+      "resume_format": "management",
+      "qualifications": {
+        "mandatory": [],
+        "note": "LearnMate has no verified list of mandatory qualifications for this path. Requirements differ by employer and change each year; read the actual job posting or the Training and Placement notice."
+      }
+    },
+    {
+      "id": "consulting",
+      "label": "Management Consulting",
+      "category": "management",
+      "summary": "Helping organisations solve business problems through structured analysis.",
+      "entry_roles": [
+        "Consulting intern / analyst"
+      ],
+      "soft_skills": [
+        {
+          "id": "communication",
+          "why": "Client-facing work."
+        },
+        {
+          "id": "critical_thinking",
+          "why": "Hypothesis-driven problem solving."
+        },
+        {
+          "id": "presentation_skills",
+          "why": "Recommendations are delivered as decks."
+        },
+        {
+          "id": "teamwork",
+          "why": "Engagements run in small teams."
+        }
+      ],
+      "projects": [
+        {
+          "id": "con-case",
+          "title": "Case write-ups",
+          "description": "Solve and write up 5 practice cases with structure, maths and recommendation.",
+          "skills": [
+            "business_strategy",
+            "problem_solving"
+          ],
+          "level": "foundation",
+          "evidence": "Your written cases."
+        },
+        {
+          "id": "con-pro-bono",
+          "title": "Pro bono project",
+          "description": "Solve a real problem for a club, NGO or local business and present recommendations.",
+          "skills": [
+            "business_strategy",
+            "communication",
+            "analytics"
+          ],
+          "level": "intermediate",
+          "evidence": "Deck and feedback from the client."
+        },
+        {
+          "id": "con-industry",
+          "title": "Industry primer",
+          "description": "Write a 3-page primer on an Indian industry with sources.",
+          "skills": [
+            "business_fundamentals",
+            "research_methods"
+          ],
+          "level": "foundation",
+          "evidence": "The primer with references."
+        }
+      ],
+      "activities": [
+        {
+          "title": "Case practice partner",
+          "kind": "practice",
+          "detail": "Two live cases a week, alternating interviewer and candidate."
+        },
+        {
+          "title": "Mental maths drills",
+          "kind": "practice",
+          "detail": "Daily 10-minute estimation and arithmetic."
+        }
+      ],
+      "iitp_courses": [
+        "HS1101",
+        "CS2104"
+      ],
+      "open_resources": [
+        "BOOK-CASE-IN-POINT",
+        "KHAN-ECON"
+      ],
+      "experience": [
+        "Consulting internships",
+        "Case competitions",
+        "Consulting club projects"
+      ],
+      "resume_format": "management",
+      "qualifications": {
+        "mandatory": [],
+        "note": "LearnMate has no verified list of mandatory qualifications for this path. Requirements differ by employer and change each year; read the actual job posting or the Training and Placement notice."
+      }
+    },
+    {
+      "id": "finance",
+      "label": "Finance",
+      "category": "management",
+      "summary": "Analysing, valuing and managing money, investments and risk.",
+      "entry_roles": [
+        "Finance analyst intern",
+        "Quant/fintech intern"
+      ],
+      "soft_skills": [
+        {
+          "id": "critical_thinking",
+          "why": "Judging assumptions in models."
+        },
+        {
+          "id": "professional_writing",
+          "why": "Investment notes."
+        },
+        {
+          "id": "negotiation",
+          "why": "Deal and client work."
+        }
+      ],
+      "projects": [
+        {
+          "id": "fin-model",
+          "title": "Company financial model",
+          "description": "Build a 3-statement model for a listed company from its annual report.",
+          "skills": [
+            "finance_fundamentals",
+            "analytics"
+          ],
+          "level": "intermediate",
+          "evidence": "Spreadsheet and assumptions sheet."
+        },
+        {
+          "id": "fin-portfolio",
+          "title": "Portfolio backtest",
+          "description": "Backtest a simple strategy on historical prices with transaction costs.",
+          "skills": [
+            "finance_fundamentals",
+            "statistics",
+            "programming"
+          ],
+          "level": "intermediate",
+          "evidence": "Code and results you computed."
+        },
+        {
+          "id": "fin-note",
+          "title": "Stock pitch",
+          "description": "A one-page investment note with a valuation range.",
+          "skills": [
+            "finance_fundamentals",
+            "communication"
+          ],
+          "level": "foundation",
+          "evidence": "The note."
+        }
+      ],
+      "activities": [
+        {
+          "title": "Read annual reports",
+          "kind": "reading",
+          "detail": "One company a month."
+        },
+        {
+          "title": "Finance club / competitions",
+          "kind": "club",
+          "detail": "Stock pitch and trading competitions where available."
+        }
+      ],
+      "iitp_courses": [
+        "MA1201"
+      ],
+      "open_resources": [
+        "KHAN-FINANCE",
+        "INVESTOPEDIA",
+        "KHAN-ECON"
+      ],
+      "experience": [
+        "Finance or fintech internships",
+        "Treasurer role in a club"
+      ],
+      "resume_format": "management",
+      "qualifications": {
+        "mandatory": [],
+        "note": "LearnMate has no verified list of mandatory qualifications. Professional certifications (e.g. CFA levels) have their own eligibility rules on the awarding body's official site."
+      }
+    },
+    {
+      "id": "marketing",
+      "label": "Marketing",
+      "category": "management",
+      "summary": "Understanding customers and growing a product's reach.",
+      "entry_roles": [
+        "Marketing / growth intern",
+        "Brand associate"
+      ],
+      "soft_skills": [
+        {
+          "id": "communication",
+          "why": "Messaging is the job."
+        },
+        {
+          "id": "presentation_skills",
+          "why": "Pitching campaigns."
+        },
+        {
+          "id": "public_speaking",
+          "why": "Representing a brand."
+        }
+      ],
+      "projects": [
+        {
+          "id": "mkt-campaign",
+          "title": "Run a real campaign",
+          "description": "Promote a club event with a planned campaign and track reach and sign-ups.",
+          "skills": [
+            "marketing_fundamentals",
+            "analytics"
+          ],
+          "level": "foundation",
+          "evidence": "Plan and the numbers you tracked."
+        },
+        {
+          "id": "mkt-research",
+          "title": "Customer research",
+          "description": "Survey and interview users of a product and write segment profiles.",
+          "skills": [
+            "user_research",
+            "marketing_fundamentals"
+          ],
+          "level": "intermediate",
+          "evidence": "Survey data and the report."
+        },
+        {
+          "id": "mkt-gtm",
+          "title": "Go-to-market plan",
+          "description": "A go-to-market plan for a product idea.",
+          "skills": [
+            "marketing_fundamentals",
+            "business_fundamentals"
+          ],
+          "level": "intermediate",
+          "evidence": "The plan."
+        }
+      ],
+      "activities": [
+        {
+          "title": "Content practice",
+          "kind": "practice",
+          "detail": "Write and post one piece of content a week for a club."
+        },
+        {
+          "title": "Marketing case competitions",
+          "kind": "competition",
+          "detail": "Where available."
+        }
+      ],
+      "iitp_courses": [
+        "HS1101"
+      ],
+      "open_resources": [
+        "SKILLSHOP",
+        "NNG"
+      ],
+      "experience": [
+        "Marketing internships",
+        "Publicity roles in fests and clubs"
+      ],
+      "resume_format": "management",
+      "qualifications": {
+        "mandatory": [],
+        "note": "LearnMate has no verified list of mandatory qualifications for this path. Requirements differ by employer and change each year; read the actual job posting or the Training and Placement notice."
+      }
+    },
+    {
+      "id": "operations",
+      "label": "Operations",
+      "category": "management",
+      "summary": "Running processes and supply chains efficiently and reliably.",
+      "entry_roles": [
+        "Operations / supply chain intern"
+      ],
+      "soft_skills": [
+        {
+          "id": "leadership",
+          "why": "Managing people and processes."
+        },
+        {
+          "id": "time_management",
+          "why": "Operations runs on schedules."
+        },
+        {
+          "id": "problem_solving",
+          "why": "Removing bottlenecks."
+        }
+      ],
+      "projects": [
+        {
+          "id": "ops-process",
+          "title": "Process improvement study",
+          "description": "Map a campus process (e.g. mess queue), measure it and propose an improvement.",
+          "skills": [
+            "operations_management",
+            "analytics"
+          ],
+          "level": "foundation",
+          "evidence": "Measurements you took and the proposal."
+        },
+        {
+          "id": "ops-forecast",
+          "title": "Demand forecast",
+          "description": "Forecast demand from historical data and evaluate the error.",
+          "skills": [
+            "statistics",
+            "operations_management"
+          ],
+          "level": "intermediate",
+          "evidence": "Notebook with error metrics."
+        },
+        {
+          "id": "ops-event",
+          "title": "Run event logistics",
+          "description": "Own logistics for a club event with a plan and post-event review.",
+          "skills": [
+            "operations_management",
+            "communication"
+          ],
+          "level": "foundation",
+          "evidence": "Plan and review."
+        }
+      ],
+      "activities": [
+        {
+          "title": "Operations cases",
+          "kind": "practice",
+          "detail": "Practise operations and guesstimate cases."
+        },
+        {
+          "title": "Event management roles",
+          "kind": "club",
+          "detail": "Logistics roles in fests."
+        }
+      ],
+      "iitp_courses": [
+        "MA1201",
+        "CS2104"
+      ],
+      "open_resources": [
+        "NPTEL",
+        "KHAN-STATS"
+      ],
+      "experience": [
+        "Operations internships",
+        "Fest logistics roles"
+      ],
+      "resume_format": "management",
+      "qualifications": {
+        "mandatory": [],
+        "note": "LearnMate has no verified list of mandatory qualifications for this path. Requirements differ by employer and change each year; read the actual job posting or the Training and Placement notice."
+      }
+    },
+    {
+      "id": "business_entrepreneurship",
+      "label": "Entrepreneurship",
+      "category": "management",
+      "summary": "Starting and growing a new venture.",
+      "entry_roles": [
+        "Founder",
+        "Founder's office / startup intern"
+      ],
+      "soft_skills": [
+        {
+          "id": "leadership",
+          "why": "Building and leading a team."
+        },
+        {
+          "id": "negotiation",
+          "why": "Partners, hires and investors."
+        },
+        {
+          "id": "public_speaking",
+          "why": "Pitching."
+        }
+      ],
+      "projects": [
+        {
+          "id": "ent-validate",
+          "title": "Problem validation",
+          "description": "Interview 15 potential users and decide whether the problem is worth solving.",
+          "skills": [
+            "user_research",
+            "business_fundamentals"
+          ],
+          "level": "foundation",
+          "evidence": "Interview notes and decision."
+        },
+        {
+          "id": "ent-mvp",
+          "title": "MVP with real users",
+          "description": "Build a minimum viable product and get it in front of 10 real users.",
+          "skills": [
+            "product_thinking",
+            "programming"
+          ],
+          "level": "intermediate",
+          "evidence": "Usage you actually observed."
+        },
+        {
+          "id": "ent-pitch",
+          "title": "Pitch deck",
+          "description": "A pitch deck with market size reasoning and unit economics.",
+          "skills": [
+            "business_fundamentals",
+            "finance_fundamentals",
+            "communication"
+          ],
+          "level": "intermediate",
+          "evidence": "Deck and feedback."
+        }
+      ],
+      "activities": [
+        {
+          "title": "Startup programmes",
+          "kind": "programme",
+          "detail": "Ask the institute incubation or entrepreneurship cell about programmes."
+        },
+        {
+          "title": "Pitch events",
+          "kind": "competition",
+          "detail": "Business plan competitions."
+        }
+      ],
+      "iitp_courses": [],
+      "open_resources": [
+        "STARTUP-SCHOOL",
+        "KHAN-FINANCE"
+      ],
+      "experience": [
+        "Startup internships",
+        "Running a student venture"
+      ],
+      "resume_format": "management",
+      "qualifications": {
+        "mandatory": [],
+        "note": "LearnMate has no verified list of mandatory qualifications for this path. Requirements differ by employer and change each year; read the actual job posting or the Training and Placement notice."
+      }
+    },
+    {
+      "id": "strategy",
+      "label": "Strategy",
+      "category": "management",
+      "summary": "Setting direction for organisations through analysis of markets and competition.",
+      "entry_roles": [
+        "Strategy analyst intern",
+        "Corporate strategy associate"
+      ],
+      "soft_skills": [
+        {
+          "id": "critical_thinking",
+          "why": "Strategy is structured judgement."
+        },
+        {
+          "id": "presentation_skills",
+          "why": "Communicating to leadership."
+        },
+        {
+          "id": "professional_writing",
+          "why": "Strategy memos."
+        }
+      ],
+      "projects": [
+        {
+          "id": "str-analysis",
+          "title": "Competitive analysis",
+          "description": "Analyse an industry with a standard framework and recommend a move for one company.",
+          "skills": [
+            "business_strategy",
+            "economics"
+          ],
+          "level": "foundation",
+          "evidence": "A 3-page memo with sources."
+        },
+        {
+          "id": "str-market",
+          "title": "Market sizing",
+          "description": "Size a market two ways and reconcile the estimates.",
+          "skills": [
+            "business_strategy",
+            "analytics"
+          ],
+          "level": "intermediate",
+          "evidence": "Spreadsheet with both estimates."
+        },
+        {
+          "id": "str-case",
+          "title": "Case competition entry",
+          "description": "Enter a strategy case competition with a team.",
+          "skills": [
+            "business_strategy",
+            "communication"
+          ],
+          "level": "intermediate",
+          "evidence": "Submission and result."
+        }
+      ],
+      "activities": [
+        {
+          "title": "Business news reading",
+          "kind": "reading",
+          "detail": "Daily business news with a one-line takeaway."
+        },
+        {
+          "title": "Case practice",
+          "kind": "practice",
+          "detail": "Weekly cases."
+        }
+      ],
+      "iitp_courses": [
+        "HS1101"
+      ],
+      "open_resources": [
+        "BOOK-CASE-IN-POINT",
+        "KHAN-ECON"
+      ],
+      "experience": [
+        "Strategy internships",
+        "Case competitions"
+      ],
+      "resume_format": "management",
+      "qualifications": {
+        "mandatory": [],
+        "note": "LearnMate has no verified list of mandatory qualifications for this path. Requirements differ by employer and change each year; read the actual job posting or the Training and Placement notice."
+      }
+    },
+    {
+      "id": "research_higher_studies",
+      "label": "Research and Higher Studies",
+      "category": "academic_other",
+      "summary": "Pursuing research, a master's or a PhD in India or abroad.",
+      "entry_roles": [
+        "Research intern",
+        "MS/PhD applicant"
+      ],
+      "soft_skills": [
+        {
+          "id": "professional_writing",
+          "why": "Papers and statements of purpose."
+        },
+        {
+          "id": "critical_thinking",
+          "why": "Research is careful reasoning."
+        },
+        {
+          "id": "presentation_skills",
+          "why": "Talks and posters."
+        }
+      ],
+      "projects": [
+        {
+          "id": "res-project",
+          "title": "Faculty-guided project",
+          "description": "A semester project with a faculty member on an open question.",
+          "skills": [
+            "research_methods"
+          ],
+          "level": "intermediate",
+          "evidence": "Report or preprint and the supervisor's name."
+        },
+        {
+          "id": "res-survey",
+          "title": "Literature survey",
+          "description": "Survey 10-15 papers in an area and identify an open problem.",
+          "skills": [
+            "research_methods",
+            "communication"
+          ],
+          "level": "foundation",
+          "evidence": "Survey document with references."
+        },
+        {
+          "id": "res-repro",
+          "title": "Reproduce a result",
+          "description": "Reproduce a published result and document differences.",
+          "skills": [
+            "research_methods",
+            "programming"
+          ],
+          "level": "intermediate",
+          "evidence": "Code and write-up."
+        }
+      ],
+      "activities": [
+        {
+          "title": "Talk to faculty",
+          "kind": "networking",
+          "detail": "Ask professors in your area of interest about projects."
+        },
+        {
+          "title": "Reading group",
+          "kind": "reading",
+          "detail": "Join or start a paper reading group."
+        }
+      ],
+      "iitp_courses": [
+        "CS2101",
+        "CS2104",
+        "CS2201"
+      ],
+      "open_resources": [
+        "MIT-OCW",
+        "NPTEL",
+        "BOOK-SIPSER",
+        "BOOK-CLRS"
+      ],
+      "experience": [
+        "Summer research internships (check each programme's official call)",
+        "Teaching assistant roles"
+      ],
+      "resume_format": "research",
+      "qualifications": {
+        "mandatory": [],
+        "note": "Admission and entrance exam requirements (e.g. GATE, GRE, programme-specific criteria) are set by each institution and exam body; check their official pages. LearnMate stores none of these rules."
+      }
+    },
+    {
+      "id": "core_engineering",
+      "label": "Core Engineering (systems)",
+      "category": "academic_other",
+      "summary": "For CSE students: systems roles close to operating systems, compilers, networks and hardware.",
+      "entry_roles": [
+        "Systems software intern",
+        "Hardware/software co-design intern"
+      ],
+      "soft_skills": [
+        {
+          "id": "problem_solving",
+          "why": "Low-level debugging."
+        },
+        {
+          "id": "teamwork",
+          "why": "Large codebases and teams."
+        },
+        {
+          "id": "professional_writing",
+          "why": "Design documents."
+        }
+      ],
+      "projects": [
+        {
+          "id": "core-shell",
+          "title": "Unix shell",
+          "description": "Write a shell with pipes, redirection and job control.",
+          "skills": [
+            "operating_systems",
+            "programming"
+          ],
+          "level": "intermediate",
+          "evidence": "Repo with tests."
+        },
+        {
+          "id": "core-alloc",
+          "title": "Memory allocator",
+          "description": "Implement malloc/free and measure fragmentation.",
+          "skills": [
+            "operating_systems",
+            "computer_architecture"
+          ],
+          "level": "advanced",
+          "evidence": "Measurements you took."
+        },
+        {
+          "id": "core-net",
+          "title": "Networked service",
+          "description": "A multi-threaded server with a simple protocol.",
+          "skills": [
+            "computer_networks",
+            "operating_systems"
+          ],
+          "level": "intermediate",
+          "evidence": "Repo and load-test results."
+        }
+      ],
+      "activities": [
+        {
+          "title": "Systems reading",
+          "kind": "reading",
+          "detail": "Work through OSTEP chapters with exercises."
+        },
+        {
+          "title": "Lab assignments deep dive",
+          "kind": "practice",
+          "detail": "Extend OS and network lab assignments beyond the requirement."
+        }
+      ],
+      "iitp_courses": [
+        "CS2102",
+        "CS2206",
+        "CS3101",
+        "CS3102"
+      ],
+      "open_resources": [
+        "OSTEP",
+        "NAND2TETRIS",
+        "BOOK-KUROSE"
+      ],
+      "experience": [
+        "Systems or semiconductor internships"
+      ],
+      "resume_format": "software",
+      "qualifications": {
+        "mandatory": [],
+        "note": "LearnMate has no verified list of mandatory qualifications for this path. Requirements differ by employer and change each year; read the actual job posting or the Training and Placement notice."
+      }
+    },
+    {
+      "id": "government_examinations",
+      "label": "Government Examinations",
+      "category": "academic_other",
+      "summary": "Preparing for competitive examinations for public sector jobs or postgraduate admission.",
+      "entry_roles": [
+        "Exam aspirant (e.g. civil services, PSU recruitment, GATE)"
+      ],
+      "soft_skills": [
+        {
+          "id": "time_management",
+          "why": "Long preparation alongside coursework."
+        },
+        {
+          "id": "professional_writing",
+          "why": "Descriptive answers."
+        },
+        {
+          "id": "interview_communication",
+          "why": "Personality tests and interviews."
+        }
+      ],
+      "projects": [
+        {
+          "id": "gov-mock",
+          "title": "Mock test log",
+          "description": "Take a full mock test every two weeks and log section scores and error types.",
+          "skills": [
+            "quantitative_aptitude",
+            "general_awareness"
+          ],
+          "level": "foundation",
+          "evidence": "Your own score log."
+        },
+        {
+          "id": "gov-notes",
+          "title": "Current affairs notes",
+          "description": "Monthly current affairs notes from official releases.",
+          "skills": [
+            "general_awareness"
+          ],
+          "level": "foundation",
+          "evidence": "Notes with sources."
+        },
+        {
+          "id": "gov-answers",
+          "title": "Answer writing practice",
+          "description": "Weekly timed descriptive answers reviewed by a peer.",
+          "skills": [
+            "communication",
+            "general_awareness"
+          ],
+          "level": "intermediate",
+          "evidence": "Answers and feedback."
+        }
+      ],
+      "activities": [
+        {
+          "title": "Read the official notification first",
+          "kind": "reading",
+          "detail": "Eligibility, syllabus and dates come only from the exam body's official notice."
+        },
+        {
+          "title": "Aptitude practice",
+          "kind": "practice",
+          "detail": "Daily 30 minutes of quantitative aptitude."
+        }
+      ],
+      "iitp_courses": [
+        "MA1101",
+        "MA1201",
+        "CS2104"
+      ],
+      "open_resources": [
+        "UPSC",
+        "NCERT",
+        "PIB"
+      ],
+      "experience": [
+        "Public sector internships where offered"
+      ],
+      "resume_format": "general",
+      "qualifications": {
+        "mandatory": [],
+        "note": "Eligibility (age limits, degree, attempts, reservations) is set by each exam's official notification, for example on the UPSC website or the organising institute's GATE website for that year. LearnMate does not store or check these rules."
+      }
+    },
+    {
+      "id": "design",
+      "label": "Design",
+      "category": "academic_other",
+      "summary": "Designing products and experiences: UX, UI and visual design.",
+      "entry_roles": [
+        "UX/UI design intern",
+        "Product designer (entry level)"
+      ],
+      "soft_skills": [
+        {
+          "id": "communication",
+          "why": "Explaining design decisions."
+        },
+        {
+          "id": "presentation_skills",
+          "why": "Design critiques."
+        },
+        {
+          "id": "teamwork",
+          "why": "Working with engineers and PMs."
+        }
+      ],
+      "projects": [
+        {
+          "id": "des-case",
+          "title": "UX case study",
+          "description": "Redesign a flow in an app you use, with research, sketches, prototype and usability test.",
+          "skills": [
+            "design_fundamentals",
+            "user_research"
+          ],
+          "level": "intermediate",
+          "evidence": "Case study with test findings."
+        },
+        {
+          "id": "des-system",
+          "title": "Mini design system",
+          "description": "Create colours, type and components for a club website.",
+          "skills": [
+            "design_fundamentals"
+          ],
+          "level": "foundation",
+          "evidence": "The design file and the shipped site."
+        },
+        {
+          "id": "des-test",
+          "title": "Usability test",
+          "description": "Run a usability test with 5 users and report the issues.",
+          "skills": [
+            "user_research"
+          ],
+          "level": "foundation",
+          "evidence": "Test plan and findings."
+        }
+      ],
+      "activities": [
+        {
+          "title": "Daily sketching",
+          "kind": "practice",
+          "detail": "15 minutes of UI sketches."
+        },
+        {
+          "title": "Design critiques",
+          "kind": "practice",
+          "detail": "Weekly critique with peers."
+        }
+      ],
+      "iitp_courses": [],
+      "open_resources": [
+        "NNG",
+        "MDN"
+      ],
+      "experience": [
+        "Design internships",
+        "Design roles in clubs and fests"
+      ],
+      "resume_format": "design",
+      "qualifications": {
+        "mandatory": [],
+        "note": "LearnMate has no verified list of mandatory qualifications for this path. Requirements differ by employer and change each year; read the actual job posting or the Training and Placement notice."
+      }
+    },
+    {
+      "id": "public_policy",
+      "label": "Public Policy",
+      "category": "academic_other",
+      "summary": "Analysing and shaping government policy, often using technology and data.",
+      "entry_roles": [
+        "Policy research intern",
+        "Fellowship applicant"
+      ],
+      "soft_skills": [
+        {
+          "id": "professional_writing",
+          "why": "Policy briefs."
+        },
+        {
+          "id": "critical_thinking",
+          "why": "Weighing evidence."
+        },
+        {
+          "id": "public_speaking",
+          "why": "Stakeholder engagement."
+        }
+      ],
+      "projects": [
+        {
+          "id": "pol-brief",
+          "title": "Policy brief",
+          "description": "A 2-page brief on a current Indian policy question with sources.",
+          "skills": [
+            "public_policy",
+            "communication"
+          ],
+          "level": "foundation",
+          "evidence": "The brief with references."
+        },
+        {
+          "id": "pol-data",
+          "title": "Policy data analysis",
+          "description": "Analyse open government data to evaluate a programme's outcomes.",
+          "skills": [
+            "statistics",
+            "public_policy"
+          ],
+          "level": "intermediate",
+          "evidence": "Notebook and summary."
+        },
+        {
+          "id": "pol-tech",
+          "title": "Civic tech prototype",
+          "description": "A tool that makes public information easier to use.",
+          "skills": [
+            "public_policy",
+            "web_development"
+          ],
+          "level": "intermediate",
+          "evidence": "Repo and user feedback."
+        }
+      ],
+      "activities": [
+        {
+          "title": "Read bill summaries",
+          "kind": "reading",
+          "detail": "Weekly reading of bill summaries."
+        },
+        {
+          "title": "Debate and policy clubs",
+          "kind": "club",
+          "detail": "Practise arguing positions."
+        }
+      ],
+      "iitp_courses": [
+        "HS1101",
+        "MA1201"
+      ],
+      "open_resources": [
+        "PRS",
+        "PIB",
+        "KHAN-ECON"
+      ],
+      "experience": [
+        "Policy research internships",
+        "Fellowships (check each programme's official criteria)"
+      ],
+      "resume_format": "general",
+      "qualifications": {
+        "mandatory": [],
+        "note": "LearnMate has no verified list of mandatory qualifications for this path. Requirements differ by employer and change each year; read the actual job posting or the Training and Placement notice."
+      }
+    },
+    {
+      "id": "other",
+      "label": "Other (your own goal)",
+      "category": "academic_other",
+      "summary": "A goal not listed here. Describe it and LearnMate will record it, but it has no skill guidance until someone defines one.",
+      "entry_roles": [],
+      "soft_skills": [],
+      "projects": [],
+      "activities": [],
+      "iitp_courses": [],
+      "open_resources": [],
+      "experience": [],
+      "resume_format": "general",
+      "qualifications": {
+        "mandatory": [],
+        "note": "LearnMate has no verified list of mandatory qualifications for this path. Requirements differ by employer and change each year; read the actual job posting or the Training and Placement notice."
+      }
+    }
+  ]
+}

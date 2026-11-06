@@ -1,0 +1,9 @@
+# Runtime
+litellm>=1.40          # every LLM call (OpenRouter provider)
+python-dotenv>=1.0     # configuration from .env
+streamlit>=1.40        # UI
+pandas>=2.0            # tables and chart data in the UI
+altair>=5.0            # interactive charts
+tzdata>=2024.1         # time zones on systems without a tz database (e.g. Windows)
+# Tests
+pytest>=8.0
